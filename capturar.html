@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>captura</title>
+<style>html,body{margin:0;overflow:hidden}iframe{width:100vw;height:100vh;border:0;display:block}</style></head><body>
+<!-- Herramienta de documentación: reproduce interacciones dentro de un iframe para tomar capturas del manual.
+     Uso: capturar.html?accion=examen | folio | login-error | editar -->
+<iframe id="f"></iframe>
+<script>
+const accion = new URLSearchParams(location.search).get("accion");
+const f = document.getElementById("f");
+const rutas = { consulta: "../index.html", examen: "../index.html?demo-sesion=usuario", folio: "../index.html", "login-error": "../login.html", editar: "../panel-admin.html?demo-sesion=admin#mitos" };
+f.src = rutas[accion];
+const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+f.addEventListener("load", async () => {
+  await esperar(2500);
+  const d = f.contentDocument, w = f.contentWindow;
+  d.documentElement.style.scrollBehavior = "auto";
+  if (accion === "examen") {
+    for (let i = 0; i < 10; i++) {
+      const correcta = w.eval("PREGUNTAS")[i].respuesta;
+      d.getElementById(`op-${i}-${i < 8 ? correcta : (correcta + 1) % 4}`).click();
+      if (i < 9) d.getElementById("btnSiguiente").click();
+    }
+    d.getElementById("btnFinalizar").click();
+    await esperar(1500);
+    w.scrollTo(0, d.getElementById("zonaResultados").getBoundingClientRect().top + w.scrollY - 140);
+  }
+  if (accion === "folio") {
+    d.getElementById("oriCategoria").value = "Anticonceptivos";
+    d.getElementById("oriDuda").value = "¿Puedo pedir métodos anticonceptivos en el centro de salud sin ir con mis papás?";
+    d.getElementById("formOrientacion").requestSubmit();
+    await esperar(800);
+    d.getElementById("campoFolio").value = "VV-7K2M9Q";
+    d.getElementById("formFolio").requestSubmit();
+    await esperar(800);
+    w.scrollTo(0, d.getElementById("orientacion").getBoundingClientRect().top + w.scrollY + 60);
+  }
+  if (accion === "consulta") {
+    d.getElementById("campoFolio").value = "VV-7K2M9Q";
+    d.getElementById("formFolio").requestSubmit();
+    await esperar(800);
+    w.scrollTo(0, d.getElementById("formFolio").getBoundingClientRect().top + w.scrollY - 130);
+  }
+  if (accion === "login-error") {
+    d.getElementById("loginCorreo").value = "usuario@educsex.demo";
+    d.getElementById("loginClave").value = "contrasenaMala";
+    d.getElementById("formLogin").requestSubmit();
+  }
+  if (accion === "editar") {
+    await esperar(500);
+    d.querySelector("#tab-mitos .btn-editar").click();
+  }
+});
+</script></body></html>

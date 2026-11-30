@@ -1,0 +1,14 @@
+{
+  "plantel": "CECyTO",
+  "grupo": "COMPLETAR",
+  "docente": "COMPLETAR",
+  "fecha_entrega": "1 de diciembre de 2026",
+  "repositorio": "https://github.com/USUARIO/educsex-villa-victoria",
+  "sitio_publicado": "https://USUARIO.github.io/educsex-villa-victoria/",
+  "integrantes": [
+    { "numero_lista": "00", "nombre": "NOMBRE COMPLETO 1" },
+    { "numero_lista": "00", "nombre": "NOMBRE COMPLETO 2" },
+    { "numero_lista": "00", "nombre": "NOMBRE COMPLETO 3" },
+    { "numero_lista": "00", "nombre": "NOMBRE COMPLETO 4" }
+  ]
+}

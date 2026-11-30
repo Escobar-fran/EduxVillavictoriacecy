@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="UTF-8"><title>Generar seed.sql</title></head>
+<body>
+<!-- Abre este archivo en el navegador (o con Chrome --headless --dump-dom) para generar supabase/seed.sql desde js/datos.js -->
+<pre id="sql"></pre>
+<script src="../js/utils.js"></script>
+<script src="../js/datos.js"></script>
+<script>
+  const q = (v) => v === null || v === undefined ? "null" : (typeof v === "number" ? String(v) : "'" + String(v).replace(/'/g, "''") + "'");
+  const l = [];
+  l.push("-- EducSex Villa Victoria — datos iniciales (generado con herramientas/generar-seed.html desde js/datos.js)");
+  l.push("-- Ejecutar DESPUÉS de schema.sql. Se puede re-ejecutar: vacía las tablas de contenido primero.");
+  l.push("truncate public.centros_salud, public.mitos, public.estadisticas_embarazo restart identity cascade;");
+  l.push("truncate public.preguntas restart identity cascade;");
+  l.push("");
+  l.push("insert into public.centros_salud (clave, tipo, categoria, nombre, institucion, clues, localidad, direccion, latitud, longitud, servicios, horario, telefono, fuente, nota) values");
+  l.push(DIRECTORIO.map((d) => `  (${[d.id, d.tipo, d.categoria, d.nombre, d.institucion, d.clues || null, d.localidad, d.direccion, d.lat ?? null, d.lng ?? null, d.servicios, d.horario, d.telefono, d.fuente, d.nota || null].map(q).join(", ")})`).join(",\n") + ";");
+  l.push("");
+  l.push("insert into public.mitos (mito, realidad, fuente_nombre, fuente_url) values");
+  l.push(MITOS.map((m) => `  (${[m.mito, m.realidad, m.fuente.nombre, m.fuente.url].map(q).join(", ")})`).join(",\n") + ";");
+  l.push("");
+  l.push("insert into public.preguntas (tema, enunciado, opciones, correcta, explicacion) values");
+  l.push(PREGUNTAS.map((p) => `  (${q(p.tema)}, ${q(p.texto)}, ${q(JSON.stringify(p.opciones))}::jsonb, ${p.respuesta}, ${q(p.explicacion)})`).join(",\n") + ";");
+  l.push("");
+  l.push("insert into public.estadisticas_embarazo (anio, ambito, total, menores_15, de_15_19, porcentaje, fuente, url) values");
+  l.push(ESTADISTICAS_EMBARAZO.map((e) => `  (${[e.anio, e.ambito, e.total, e.menores_15, e.de_15_19, e.porcentaje, e.fuente, e.url].map(q).join(", ")})`).join(",\n") + ";");
+  document.getElementById("sql").textContent = l.join("\n") + "\n";
+</script>
+</body></html>

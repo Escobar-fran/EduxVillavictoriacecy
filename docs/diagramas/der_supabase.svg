@@ -1,0 +1,113 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1140' height='1060' viewBox='0 0 1140 1060' font-family='Segoe UI, Noto Sans, Arial, sans-serif'>
+<defs><marker id='f' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs>
+<rect width='1140' height='1060' fill='#fff'/>
+<text x='570.0' y='34' text-anchor='middle' font-size='22' font-weight='700' fill='#111'>Diagrama Entidad-Relación (DER) — Supabase / PostgreSQL</text>
+<text x='570.0' y='56' text-anchor='middle' font-size='13' fill='#555'>Coincide con supabase/schema.sql · PK = llave primaria · FK = llave foránea · UQ = única · RLS activado en todas las tablas</text>
+<rect x='40' y='90' width='300' height='104' rx='6' fill='#eee' stroke='#333' stroke-width='1.5'/>
+<rect x='40' y='90' width='300' height='30' rx='6' fill='#222'/>
+<text x='190.0' y='109.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>auth.users</text>
+<text x='52' y='139.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id uuid</text>
+<text x='52' y='161.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>email text</text>
+<text x='52' y='183.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>raw_user_meta_data jsonb</text>
+<rect x='40' y='270' width='300' height='170' rx='6' fill='#fdecef' stroke='#333' stroke-width='1.5'/>
+<rect x='40' y='270' width='300' height='30' rx='6' fill='#222'/>
+<text x='190.0' y='289.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>perfiles</text>
+<text x='52' y='319.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK,FK id uuid → auth.users</text>
+<text x='52' y='341.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>nombre text</text>
+<text x='52' y='363.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>correo text</text>
+<text x='52' y='385.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>grupo text</text>
+<text x='52' y='407.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>rol text (admin|usuario)</text>
+<text x='52' y='429.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>creado_en timestamptz</text>
+<rect x='420' y='270' width='300' height='170' rx='6' fill='#e6f4fa' stroke='#333' stroke-width='1.5'/>
+<rect x='420' y='270' width='300' height='30' rx='6' fill='#222'/>
+<text x='570.0' y='289.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>evaluaciones</text>
+<text x='432' y='319.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='432' y='341.2' text-anchor='start' font-size='12' font-weight='700' fill='#0b7fa3'>FK usuario_id uuid → perfiles</text>
+<text x='432' y='363.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>correctas int</text>
+<text x='432' y='385.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>total int</text>
+<text x='432' y='407.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>porcentaje numeric(5,2)</text>
+<text x='432' y='429.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>creado_en timestamptz</text>
+<rect x='800' y='270' width='300' height='148' rx='6' fill='#e6f4fa' stroke='#333' stroke-width='1.5'/>
+<rect x='800' y='270' width='300' height='30' rx='6' fill='#222'/>
+<text x='950.0' y='289.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>respuestas_evaluacion</text>
+<text x='812' y='319.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='812' y='341.2' text-anchor='start' font-size='12' font-weight='700' fill='#0b7fa3'>FK evaluacion_id → evaluaciones</text>
+<text x='812' y='363.2' text-anchor='start' font-size='12' font-weight='700' fill='#0b7fa3'>FK pregunta_id → preguntas</text>
+<text x='812' y='385.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>opcion_elegida smallint</text>
+<text x='812' y='407.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>es_correcta boolean</text>
+<rect x='800' y='560' width='300' height='192' rx='6' fill='#e3f6ec' stroke='#333' stroke-width='1.5'/>
+<rect x='800' y='560' width='300' height='30' rx='6' fill='#222'/>
+<text x='950.0' y='579.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>preguntas</text>
+<text x='812' y='609.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='812' y='631.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>tema text</text>
+<text x='812' y='653.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>enunciado text</text>
+<text x='812' y='675.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>opciones jsonb [4]</text>
+<text x='812' y='697.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>correcta smallint (0–3)</text>
+<text x='812' y='719.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>explicacion text</text>
+<text x='812' y='741.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>activa boolean</text>
+<rect x='40' y='560' width='300' height='214' rx='6' fill='#f3ecfb' stroke='#333' stroke-width='1.5'/>
+<rect x='40' y='560' width='300' height='30' rx='6' fill='#222'/>
+<text x='190.0' y='579.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>mensajes_anonimos</text>
+<text x='52' y='609.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='52' y='631.2' text-anchor='start' font-size='12' font-weight='700' fill='#111'>UQ folio text (VV-XXXXXX)</text>
+<text x='52' y='653.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>categoria text</text>
+<text x='52' y='675.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>mensaje text</text>
+<text x='52' y='697.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>respuesta text</text>
+<text x='52' y='719.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>estado text</text>
+<text x='52' y='741.2' text-anchor='start' font-size='12' font-weight='700' fill='#0b7fa3'>FK respondido_por → perfiles</text>
+<text x='52' y='763.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>creado_en / respondido_en</text>
+<rect x='420' y='560' width='300' height='214' rx='6' fill='#e3f6ec' stroke='#333' stroke-width='1.5'/>
+<rect x='420' y='560' width='300' height='30' rx='6' fill='#222'/>
+<text x='570.0' y='579.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>centros_salud</text>
+<text x='432' y='609.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='432' y='631.2' text-anchor='start' font-size='12' font-weight='700' fill='#111'>UQ clave text</text>
+<text x='432' y='653.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>tipo · categoria text</text>
+<text x='432' y='675.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>nombre · institucion text</text>
+<text x='432' y='697.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>clues · localidad text</text>
+<text x='432' y='719.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>latitud · longitud numeric</text>
+<text x='432' y='741.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>servicios · horario · telefono</text>
+<text x='432' y='763.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>activo boolean</text>
+<rect x='420' y='805' width='300' height='148' rx='6' fill='#e3f6ec' stroke='#333' stroke-width='1.5'/>
+<rect x='420' y='805' width='300' height='30' rx='6' fill='#222'/>
+<text x='570.0' y='824.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>mitos</text>
+<text x='432' y='854.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='432' y='876.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>mito text</text>
+<text x='432' y='898.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>realidad text</text>
+<text x='432' y='920.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>fuente_nombre · fuente_url</text>
+<text x='432' y='942.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>activo boolean</text>
+<rect x='800' y='805' width='300' height='148' rx='6' fill='#fff6dc' stroke='#333' stroke-width='1.5'/>
+<rect x='800' y='805' width='300' height='30' rx='6' fill='#222'/>
+<text x='950.0' y='824.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>estadisticas_embarazo</text>
+<text x='812' y='854.2' text-anchor='start' font-size='12' font-weight='700' fill='#7a1f3d'>PK id bigint</text>
+<text x='812' y='876.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>anio int · ambito text (UQ)</text>
+<text x='812' y='898.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>total · menores_15 · de_15_19</text>
+<text x='812' y='920.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>porcentaje numeric(5,2)</text>
+<text x='812' y='942.2' text-anchor='start' font-size='12' font-weight='400' fill='#111'>fuente · url text</text>
+<polyline points='190,194 190,270' fill='none' stroke='#333' stroke-width='1.6'/>
+<text x='204' y='212.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>1</text>
+<text x='204' y='264.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>1</text>
+<text x='250' y='234.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>crea (trigger)</text>
+<polyline points='340,330 420,330' fill='none' stroke='#333' stroke-width='1.6'/>
+<text x='350' y='324.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>1</text>
+<text x='408' y='324.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>N</text>
+<text x='380' y='354.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>realiza</text>
+<polyline points='720,330 800,330' fill='none' stroke='#333' stroke-width='1.6'/>
+<text x='730' y='324.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>1</text>
+<text x='788' y='324.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>N</text>
+<text x='760' y='354.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>contiene</text>
+<polyline points='950,560 950,418' fill='none' stroke='#333' stroke-width='1.6'/>
+<text x='964' y='554.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>1</text>
+<text x='964' y='438.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>N</text>
+<text x='1030' y='524.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>se responde en</text>
+<polyline points='190,440 190,560' fill='none' stroke='#333' stroke-width='1.6'/>
+<text x='214' y='458.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>0..1</text>
+<text x='204' y='554.55' text-anchor='middle' font-size='13' font-weight='700' fill='#7a1f3d'>N</text>
+<text x='270' y='524.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>responde (admin)</text>
+<text x='190' y='835.4000000000001' text-anchor='middle' font-size='12' font-weight='400' fill='#555'>Tablas de catálogo (sin FK):</text>
+<text x='190' y='849.8000000000001' text-anchor='middle' font-size='12' font-weight='400' fill='#555'>centros_salud, mitos y</text>
+<text x='190' y='864.2' text-anchor='middle' font-size='12' font-weight='400' fill='#555'>estadisticas_embarazo se leen</text>
+<text x='190' y='878.6000000000001' text-anchor='middle' font-size='12' font-weight='400' fill='#555'>públicamente y solo admin</text>
+<text x='190' y='893.0000000000001' text-anchor='middle' font-size='12' font-weight='400' fill='#555'>las modifica (RLS).</text>
+<rect x='40' y='1000' width='1060' height='44' rx='6' fill='#f7f7f7' stroke='#ccc'/>
+<text x='570' y='1026.2' text-anchor='middle' font-size='12' font-weight='400' fill='#333'>Funciones: es_admin() · crear_perfil_nuevo_usuario() [trigger] · proteger_rol() [trigger] · crear_mensaje_anonimo() · consultar_folio() · guardar_evaluacion() · estadisticas_publicas()</text>
+</svg>

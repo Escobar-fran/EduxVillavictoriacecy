@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi panel · EducSex Villa Victoria</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="assets/img/logo-educsex.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top barra-nav" aria-label="Menú del panel">
+      <div class="container-fluid">
+        <a class="navbar-brand marca" href="index.html">
+          <span class="logo" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+          EducSex <span class="texto-neon-verde">Villa Victoria</span>
+        </a>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-sm btn-outline-light" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Sitio</a>
+          <button type="button" class="btn btn-sm btn-outline-light" id="btnSalir"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Salir</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina-panel">
+    <div class="container" id="contenidoPanel" hidden>
+      <div id="avisoPermiso"></div>
+      <div class="encabezado-panel">
+        <div>
+          <h1 class="h3 mb-1">Hola, <span id="nombrePersona" class="texto-neon-verde"></span></h1>
+          <p class="mb-0 texto-suave"><span class="insignia-rol rol-usuario" id="insigniaRol">USUARIO</span> <span id="grupoPersona"></span> · Panel de consulta y evaluaciones</p>
+        </div>
+        <a class="btn btn-neon-verde" href="index.html#examen"><i class="fa-solid fa-clipboard-question" aria-hidden="true"></i> Responder cuestionario</a>
+      </div>
+
+      <div class="row g-3 mb-4" id="kpisUsuario"></div>
+
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <section class="tarjeta-neon h-100" aria-labelledby="tituloAvance">
+            <h2 id="tituloAvance" class="h5"><i class="fa-solid fa-chart-line texto-neon-azul" aria-hidden="true"></i> Mi avance</h2>
+            <div class="caja-grafica"><canvas id="graficaAvance" role="img" aria-label="Gráfica de línea con el porcentaje de aciertos en cada intento"></canvas></div>
+          </section>
+        </div>
+        <div class="col-lg-5">
+          <section class="tarjeta-neon h-100" aria-labelledby="tituloConsulta">
+            <h2 id="tituloConsulta" class="h5"><i class="fa-solid fa-book-open texto-neon-verde" aria-hidden="true"></i> Consulta</h2>
+            <div class="list-group list-group-flush">
+              <a class="list-group-item list-group-item-action bg-transparent text-light" href="index.html#normativa"><i class="fa-solid fa-landmark me-2" aria-hidden="true"></i> Normativa y cifras oficiales</a>
+              <a class="list-group-item list-group-item-action bg-transparent text-light" href="index.html#derechos"><i class="fa-solid fa-scale-balanced me-2" aria-hidden="true"></i> Derechos sexuales y reproductivos</a>
+              <a class="list-group-item list-group-item-action bg-transparent text-light" href="index.html#mitos"><i class="fa-solid fa-lightbulb me-2" aria-hidden="true"></i> Mitos y realidades</a>
+              <a class="list-group-item list-group-item-action bg-transparent text-light" href="index.html#directorio"><i class="fa-solid fa-map-location-dot me-2" aria-hidden="true"></i> Mapa de centros de salud</a>
+              <a class="list-group-item list-group-item-action bg-transparent text-light" href="index.html#estadistica"><i class="fa-solid fa-chart-pie me-2" aria-hidden="true"></i> Estadística e impacto</a>
+              <a class="list-group-item list-group-item-action bg-transparent text-light" href="index.html#orientacion"><i class="fa-solid fa-user-secret me-2" aria-hidden="true"></i> Chat de orientación anónimo</a>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="tarjeta-neon mt-4" aria-labelledby="tituloHistorial">
+        <h2 id="tituloHistorial" class="h5"><i class="fa-solid fa-clock-rotate-left texto-neon-azul" aria-hidden="true"></i> Historial de evaluaciones</h2>
+        <div class="table-responsive">
+          <table class="table table-dark table-striped align-middle mb-0">
+            <thead><tr><th scope="col">#</th><th scope="col">Fecha</th><th scope="col">Aciertos</th><th scope="col">Porcentaje</th><th scope="col">Resultado</th></tr></thead>
+            <tbody id="tablaHistorial"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/calculos.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/panel-usuario.js"></script>
+</body>
+</html>

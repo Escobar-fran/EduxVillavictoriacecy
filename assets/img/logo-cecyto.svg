@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" role="img" aria-label="CECyTO">
+  <!-- LOGOTIPO PROVISIONAL. Reemplazar por el logotipo oficial guardándolo como assets/img/logo-cecyto.png -->
+  <rect width="220" height="80" rx="10" fill="#ffffff"/>
+  <circle cx="40" cy="40" r="28" fill="#7a1f3d"/>
+  <path d="M28 40a12 12 0 1 1 12 12" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="4" fill="#d4a017"/>
+  <text x="78" y="46" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#7a1f3d">CECyTO</text>
+  <text x="79" y="64" font-family="Arial, sans-serif" font-size="7.4" fill="#444">Colegio de Estudios Científicos y Tecnológicos</text>
+</svg>

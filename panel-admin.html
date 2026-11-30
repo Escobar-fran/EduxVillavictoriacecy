@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de administración · EducSex Villa Victoria</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="assets/img/logo-educsex.svg" type="image/svg+xml">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-dark fixed-top barra-nav" aria-label="Menú del panel">
+      <div class="container-fluid">
+        <a class="navbar-brand marca" href="index.html">
+          <span class="logo" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+          EducSex <span class="texto-neon-verde">Admin</span>
+        </a>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-sm btn-outline-light" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Sitio</a>
+          <button type="button" class="btn btn-sm btn-outline-light" id="btnSalir"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Salir</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pagina-panel">
+    <div class="container-xl" id="contenidoPanel" hidden>
+      <div class="encabezado-panel">
+        <div>
+          <h1 class="h3 mb-1">Panel de administración</h1>
+          <p class="mb-0 texto-suave"><span class="insignia-rol rol-admin">ADMIN</span> <span id="nombrePersona"></span> · Gestión de contenidos, orientación y resultados</p>
+        </div>
+      </div>
+
+      <ul class="nav nav-tabs tabs-panel mb-3 flex-nowrap overflow-auto" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab-resumen" type="button" role="tab"><i class="fa-solid fa-gauge" aria-hidden="true"></i> Resumen</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-mensajes" type="button" role="tab"><i class="fa-solid fa-user-secret" aria-hidden="true"></i> Chat anónimo <span class="badge text-bg-warning" id="contadorPendientes"></span></button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-centros_salud" type="button" role="tab"><i class="fa-solid fa-hospital" aria-hidden="true"></i> Centros</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-mitos" type="button" role="tab"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Mitos</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-preguntas" type="button" role="tab"><i class="fa-solid fa-clipboard-question" aria-hidden="true"></i> Preguntas</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-estadisticas_embarazo" type="button" role="tab"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Estadísticas</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-evaluaciones" type="button" role="tab"><i class="fa-solid fa-list-check" aria-hidden="true"></i> Evaluaciones</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-perfiles" type="button" role="tab"><i class="fa-solid fa-users" aria-hidden="true"></i> Usuarios</button></li>
+      </ul>
+
+      <div id="avisoAdmin" role="status" aria-live="polite"></div>
+
+      <div class="tab-content">
+        <section class="tab-pane fade show active" id="tab-resumen" role="tabpanel" aria-label="Resumen">
+          <div class="row g-3 mb-4" id="kpisAdmin"></div>
+          <div class="row g-4">
+            <div class="col-lg-7"><div class="tarjeta-neon"><h2 class="h6">Aciertos por tema (todas las evaluaciones)</h2><div class="caja-grafica"><canvas id="graficaTemasAdmin" role="img" aria-label="Aciertos por tema"></canvas></div></div></div>
+            <div class="col-lg-5"><div class="tarjeta-neon"><h2 class="h6">Distribución de resultados</h2><div class="caja-grafica"><canvas id="graficaNiveles" role="img" aria-label="Distribución de resultados por nivel"></canvas></div></div></div>
+          </div>
+        </section>
+
+        <section class="tab-pane fade" id="tab-mensajes" role="tabpanel" aria-label="Chat anónimo">
+          <div class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Filtrar mensajes">
+            <button type="button" class="btn btn-filtro" data-filtro="pendiente" aria-pressed="true">Pendientes</button>
+            <button type="button" class="btn btn-filtro" data-filtro="respondido" aria-pressed="false">Respondidos</button>
+            <button type="button" class="btn btn-filtro" data-filtro="todos" aria-pressed="false">Todos</button>
+          </div>
+          <div id="listaMensajes" class="d-flex flex-column gap-3"></div>
+        </section>
+
+        <section class="tab-pane fade" id="tab-centros_salud" role="tabpanel" aria-label="Centros de salud"></section>
+        <section class="tab-pane fade" id="tab-mitos" role="tabpanel" aria-label="Mitos"></section>
+        <section class="tab-pane fade" id="tab-preguntas" role="tabpanel" aria-label="Preguntas"></section>
+        <section class="tab-pane fade" id="tab-estadisticas_embarazo" role="tabpanel" aria-label="Estadísticas oficiales"></section>
+        <section class="tab-pane fade" id="tab-evaluaciones" role="tabpanel" aria-label="Evaluaciones"></section>
+        <section class="tab-pane fade" id="tab-perfiles" role="tabpanel" aria-label="Usuarios"></section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal genérico para crear y editar registros -->
+  <div class="modal fade" id="modalEditor" tabindex="-1" aria-labelledby="modalEditorTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <form class="modal-content modal-neon" id="formEditor" novalidate>
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalEditorTitulo">Editar</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body"><div class="row g-3" id="camposEditor"></div><div id="errorEditor" class="mt-3" role="alert"></div></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cancelar</button>
+          <button type="submit" class="btn btn-neon-verde"><i class="fa-solid fa-floppy-disk" aria-hidden="true"></i> Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/calculos.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/panel-admin.js"></script>
+</body>
+</html>

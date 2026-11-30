@@ -1,0 +1,70 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1040' viewBox='0 0 900 1040' font-family='Segoe UI, Noto Sans, Arial, sans-serif'>
+<defs><marker id='f' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs>
+<rect width='900' height='1040' fill='#fff'/>
+<text x='450.0' y='34' text-anchor='middle' font-size='22' font-weight='700' fill='#111'>Diagrama de flujo 1: Inicio de sesión y control de acceso por rol</text>
+<text x='450.0' y='56' text-anchor='middle' font-size='13' fill='#555'>Proceso: login.html → Supabase Auth → perfiles.rol → panel correspondiente</text>
+<rect x='240.0' y='78.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='330' y='104.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Inicio</text>
+<polyline points='330,122 330,160' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='246.0,160.0 430.0,160.0 414.0,210.0 230.0,210.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='330' y='181.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Capturar correo</text>
+<text x='330' y='196.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>y contraseña</text>
+<polyline points='330,210 330,250' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='330,250.0 435.0,290 330,330.0 225.0,290' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='330' y='286.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Formato válido?</text>
+<text x='330' y='301.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(correo, ≥ 8 car.)</text>
+<polyline points='435,290 640,290 640,185 430,185' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='545' y='280' width='30' height='18' fill='#fff'/>
+<text x='560' y='293.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<text x='700' y='227.125' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>Marcar campos</text>
+<text x='700' y='240.925' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>inválidos</text>
+<polyline points='330,330 330,380' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='333' y='342' width='30' height='18' fill='#fff'/>
+<text x='348' y='355.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='230.0' y='380.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='330' y='401.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Enviar a Supabase Auth</text>
+<text x='330' y='416.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>signInWithPassword()</text>
+<path d='M555.0,384.0 a85.0,9 0 0,1 170,0 v42 a85.0,9 0 0,1 -170,0 z' fill='#fdecef' stroke='#7a1f3d' stroke-width='2'/>
+<path d='M555.0,384.0 a85.0,9 0 0,0 170,0' fill='none' stroke='#7a1f3d' stroke-width='2'/>
+<text x='640' y='413.2' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>auth.users</text>
+<polyline points='430,405 555,405' fill='none' stroke='#222' stroke-width='1.7' stroke-dasharray='6 4' marker-end='url(#f)'/>
+<polyline points='330,430 330,470' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='330,470.0 435.0,510 330,550.0 225.0,510' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='330' y='506.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Credenciales</text>
+<text x='330' y='521.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>correctas?</text>
+<polyline points='225,510 90,510 90,185 230,185' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='145' y='500' width='30' height='18' fill='#fff'/>
+<text x='160' y='513.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<text x='90' y='597.125' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>Mostrar “Correo o</text>
+<text x='90' y='610.925' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>contraseña incorrectos”</text>
+<polyline points='330,550 330,600' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='333' y='562' width='30' height='18' fill='#fff'/>
+<text x='348' y='575.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='230.0' y='600.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='330' y='621.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Consultar perfil</text>
+<text x='330' y='636.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(tabla perfiles, RLS)</text>
+<path d='M555.0,604.0 a85.0,9 0 0,1 170,0 v42 a85.0,9 0 0,1 -170,0 z' fill='#fdecef' stroke='#7a1f3d' stroke-width='2'/>
+<path d='M555.0,604.0 a85.0,9 0 0,0 170,0' fill='none' stroke='#7a1f3d' stroke-width='2'/>
+<text x='640' y='633.2' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>perfiles</text>
+<polyline points='430,625 555,625' fill='none' stroke='#222' stroke-width='1.7' stroke-dasharray='6 4' marker-end='url(#f)'/>
+<polyline points='330,650 330,690' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='330,690.0 435.0,730 330,770.0 225.0,730' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='330' y='734.375' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿rol = 'admin'?</text>
+<polyline points='435,730 620,730 620,820' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='525' y='720' width='30' height='18' fill='#fff'/>
+<text x='540' y='733.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='520.0' y='820.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='620' y='841.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Abrir Panel de</text>
+<text x='620' y='856.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Administrador</text>
+<polyline points='330,770 330,820' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='333' y='782' width='30' height='18' fill='#fff'/>
+<text x='348' y='795.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<rect x='230.0' y='820.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='330' y='841.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Abrir Panel de</text>
+<text x='330' y='856.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Usuario</text>
+<polyline points='330,870 330,940' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polyline points='620,870 620,905 340,905 340,940' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='240.0' y='940.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='330' y='966.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Fin</text>
+<text x='450' y='1019.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>Seguridad: aunque se escriba la URL panel-admin.html, auth.js redirige si el rol no es admin, y las políticas RLS impiden leer o escribir datos ajenos.</text>
+</svg>

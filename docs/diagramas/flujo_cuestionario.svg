@@ -1,0 +1,74 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='920' height='1120' viewBox='0 0 920 1120' font-family='Segoe UI, Noto Sans, Arial, sans-serif'>
+<defs><marker id='f' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs>
+<rect width='920' height='1120' fill='#fff'/>
+<text x='460.0' y='34' text-anchor='middle' font-size='22' font-weight='700' fill='#111'>Diagrama de flujo 3: Cuestionario interactivo y evaluación</text>
+<text x='460.0' y='56' text-anchor='middle' font-size='13' fill='#555'>Proceso: index.html#examen → guardar_evaluacion() → panel de usuario</text>
+<rect x='230.0' y='78.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='320' y='104.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Inicio</text>
+<polyline points='320,122 320,160' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='220.0' y='160.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='320' y='181.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Cargar preguntas activas</text>
+<text x='320' y='196.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(tabla preguntas)</text>
+<polyline points='320,210 320,250' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='236.0,250.0 420.0,250.0 404.0,300.0 220.0,300.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='320' y='271.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Mostrar pregunta i y</text>
+<text x='320' y='286.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>elegir opción A–D</text>
+<polyline points='320,300 320,340' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='320,340.0 425.0,380 320,420.0 215.0,380' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='320' y='384.375' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Finalizar?</text>
+<polyline points='425,380 650,380 650,275 420,275' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='545' y='370' width='30' height='18' fill='#fff'/>
+<text x='560' y='383.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<text x='720' y='334.025' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>Anterior / Siguiente</text>
+<polyline points='320,420 320,470' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='323' y='432' width='30' height='18' fill='#fff'/>
+<text x='338' y='445.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<polygon points='320,470.0 425.0,510 320,550.0 215.0,510' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='320' y='506.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Hay preguntas</text>
+<text x='320' y='521.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>sin contestar?</text>
+<polyline points='425,510 650,510 650,560' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='545' y='500' width='30' height='18' fill='#fff'/>
+<text x='560' y='513.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<polygon points='650,560.0 755.0,600 650,640.0 545.0,600' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='650' y='596.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Finalizar de</text>
+<text x='650' y='611.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>todos modos?</text>
+<polyline points='755,600 840,600 840,275 420,280' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='785' y='590' width='30' height='18' fill='#fff'/>
+<text x='800' y='603.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<polyline points='650,640 650,680 330,680 330,700' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='653' y='650' width='30' height='18' fill='#fff'/>
+<text x='668' y='663.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<polyline points='320,550 320,700' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='323' y='562' width='30' height='18' fill='#fff'/>
+<text x='338' y='575.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<rect x='205.0' y='700.0' width='230' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='320' y='721.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Calcular aciertos, % y nivel</text>
+<text x='320' y='736.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(EducCalculos.calificar)</text>
+<polyline points='320,750 320,790' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='226.0,790.0 430.0,790.0 414.0,840.0 210.0,840.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='320' y='811.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Mostrar resultado y</text>
+<text x='320' y='826.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>explicaciones de errores</text>
+<polyline points='320,840 320,880' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='320,880.0 425.0,920 320,960.0 215.0,920' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='320' y='916.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Sesión</text>
+<text x='320' y='931.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>iniciada?</text>
+<polyline points='215,920 110,920 110,1030 230,1030' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='155' y='910' width='30' height='18' fill='#fff'/>
+<text x='170' y='923.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<text x='170' y='972.125' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>Invitar a</text>
+<text x='170' y='985.925' text-anchor='middle' font-size='11.5' font-weight='400' fill='#555'>iniciar sesión</text>
+<polyline points='425,920 600,920' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='455' y='910' width='30' height='18' fill='#fff'/>
+<text x='470' y='923.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='600.0' y='895.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='700' y='916.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>RPC guardar_evaluacion</text>
+<text x='700' y='931.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(recalcula en servidor)</text>
+<path d='M615.0,989.0 a85.0,9 0 0,1 170,0 v42 a85.0,9 0 0,1 -170,0 z' fill='#fdecef' stroke='#7a1f3d' stroke-width='2'/>
+<path d='M615.0,989.0 a85.0,9 0 0,0 170,0' fill='none' stroke='#7a1f3d' stroke-width='2'/>
+<text x='700' y='1011.0' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>evaluaciones</text>
+<text x='700' y='1025.3999999999999' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>respuestas_evaluacion</text>
+<polyline points='700,945 700,980' fill='none' stroke='#222' stroke-width='1.7' stroke-dasharray='6 4' marker-end='url(#f)'/>
+<polyline points='600,1010 410,1030' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='230.0' y='1018.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='320' y='1044.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Fin</text>
+</svg>

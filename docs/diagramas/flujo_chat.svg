@@ -1,0 +1,72 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='900' viewBox='0 0 1000 900' font-family='Segoe UI, Noto Sans, Arial, sans-serif'>
+<defs><marker id='f' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs>
+<rect width='1000' height='900' fill='#fff'/>
+<text x='500.0' y='34' text-anchor='middle' font-size='22' font-weight='700' fill='#111'>Diagrama de flujo 4: Chat de orientación anónimo</text>
+<text x='500.0' y='56' text-anchor='middle' font-size='13' fill='#555'>Carriles: persona joven (sin cuenta) · administración (panel-admin.html)</text>
+<line x1='500' y1='75' x2='500' y2='880' stroke='#bbb' stroke-dasharray='5 5'/>
+<text x='250' y='89.9' text-anchor='middle' font-size='14' font-weight='700' fill='#0b7fa3'>Persona joven (anónima)</text>
+<text x='750' y='89.9' text-anchor='middle' font-size='14' font-weight='700' fill='#7a1f3d'>Administración / orientación</text>
+<rect x='160.0' y='108.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='250' y='134.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Inicio</text>
+<polyline points='250,152 250,190' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='166.0,190.0 350.0,190.0 334.0,240.0 150.0,240.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='250' y='211.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Escribir categoría y</text>
+<text x='250' y='226.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>duda (sin nombre)</text>
+<polyline points='250,240 250,280' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='250,280.0 355.0,320 250,360.0 145.0,320' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='250' y='316.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Duda con</text>
+<text x='250' y='331.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>≥ 10 caracteres?</text>
+<polyline points='145,320 60,320 60,215 150,215' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='95' y='310' width='30' height='18' fill='#fff'/>
+<text x='110' y='323.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<polyline points='250,360 250,400' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='253' y='372' width='30' height='18' fill='#fff'/>
+<text x='268' y='385.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='135.0' y='400.0' width='230' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='250' y='421.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>RPC crear_mensaje_anonimo</text>
+<text x='250' y='436.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>→ genera folio VV-XXXXXX</text>
+<path d='M415.0,499.0 a85.0,9 0 0,1 170,0 v42 a85.0,9 0 0,1 -170,0 z' fill='#fdecef' stroke='#7a1f3d' stroke-width='2'/>
+<path d='M415.0,499.0 a85.0,9 0 0,0 170,0' fill='none' stroke='#7a1f3d' stroke-width='2'/>
+<text x='500' y='528.2' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>mensajes_anonimos</text>
+<polyline points='310,450 310,520 415,520' fill='none' stroke='#222' stroke-width='1.7' stroke-dasharray='6 4' marker-end='url(#f)'/>
+<polyline points='250,450 250,600' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='166.0,600.0 350.0,600.0 334.0,650.0 150.0,650.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='250' y='629.375' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Mostrar y guardar folio</text>
+<polyline points='250,650 250,690' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='145.0' y='690.0' width='210' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='250' y='711.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Consultar con folio</text>
+<text x='250' y='726.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(RPC consultar_folio)</text>
+<polyline points='250,740 250,770' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='250,765.0 355.0,805 250,845.0 145.0,805' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='250' y='801.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Ya tiene</text>
+<text x='250' y='816.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>respuesta?</text>
+<polyline points='145,805 60,805 60,715 145,715' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='95' y='795' width='30' height='18' fill='#fff'/>
+<text x='110' y='808.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<polyline points='355,805 410,805 410,860 320,860' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='365' y='795' width='30' height='18' fill='#fff'/>
+<text x='380' y='808.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='185.0' y='842.0' width='130' height='36' rx='18.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='250' y='864.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Leer respuesta</text>
+<rect x='650.0' y='108.0' width='200' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='750' y='134.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Inicio (rol admin)</text>
+<polyline points='750,152 750,190' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='650.0' y='190.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='750' y='211.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Abrir pestaña</text>
+<text x='750' y='226.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>“Chat anónimo”</text>
+<polyline points='750,240 750,280' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='640.0' y='280.0' width='220' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='750' y='301.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Listar mensajes pendientes</text>
+<text x='750' y='316.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(RLS: solo admin)</text>
+<polyline points='750,330 750,400' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='666.0,400.0 850.0,400.0 834.0,450.0 650.0,450.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='750' y='429.375' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Escribir respuesta</text>
+<polyline points='750,450 750,495' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='650.0' y='495.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='750' y='516.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Guardar: estado =</text>
+<text x='750' y='531.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>'respondido'</text>
+<polyline points='650,520 585,520' fill='none' stroke='#222' stroke-width='1.7' stroke-dasharray='6 4' marker-end='url(#f)'/>
+<polyline points='750,545 750,600' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='660.0' y='600.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='750' y='626.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Fin</text>
+</svg>

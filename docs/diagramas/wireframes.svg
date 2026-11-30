@@ -1,0 +1,278 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='1530' viewBox='0 0 1400 1530' font-family='Segoe UI, Noto Sans, Arial, sans-serif'>
+<defs><marker id='f' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs>
+<rect width='1400' height='1530' fill='#fff'/>
+<text x='700.0' y='34' text-anchor='middle' font-size='22' font-weight='700' fill='#111'>Bosquejos (wireframes) de la interfaz — EducSex Villa Victoria</text>
+<text x='700.0' y='56' text-anchor='middle' font-size='13' fill='#555'>Baja fidelidad · rejilla Bootstrap de 12 columnas · identidad CECyTO en encabezado y pie · versión de escritorio y móvil</text>
+<rect x='40' y='100' width='420' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='250.0' y='91.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>1. Inicio de sesión (login.html)</text>
+<rect x='40' y='100' width='420' height='34' rx='8' fill='#222'/>
+<rect x='50' y='107' width='58' height='20' fill='#fff'/>
+<text x='79' y='120.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='160' y='120.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='130' y='160' width='240' height='320' fill='#f6f6f6' stroke='#888' stroke-width='1'/>
+<rect x='170' y='172' width='70' height='40' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='205.0' y='195.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Logo CECyTO</text>
+<rect x='260' y='172' width='70' height='40' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='295.0' y='195.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Logo EducSex</text>
+<rect x='150' y='225' width='100' height='22' fill='#cdeefa' stroke='#888' stroke-width='1'/>
+<text x='200.0' y='239.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Iniciar sesión</text>
+<rect x='250' y='225' width='100' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='300.0' y='239.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Crear cuenta</text>
+<rect x='150' y='270' width='200' height='28' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='250.0' y='287.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Correo electrónico</text>
+<rect x='150' y='320' width='200' height='28' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='250.0' y='337.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Contraseña  👁</text>
+<rect x='150' y='380' width='200' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='250.0' y='395.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Entrar</text>
+<rect x='150' y='418' width='200' height='44' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='250.0' y='437.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Mensajes de error /</text>
+<text x='250.0' y='450.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>cuentas demo</text>
+<rect x='500' y='100' width='420' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='710.0' y='91.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>2. Inicio y Normativa (index.html)</text>
+<rect x='500' y='100' width='420' height='34' rx='8' fill='#222'/>
+<rect x='510' y='107' width='58' height='20' fill='#fff'/>
+<text x='539' y='120.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='620' y='120.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='520' y='150' width='230' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='635.0' y='168.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Sello CECyTO + módulo</text>
+<rect x='520' y='190' width='230' height='60' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='635.0' y='217.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Título de bienvenida</text>
+<text x='635.0' y='230.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>+ descripción</text>
+<rect x='520' y='260' width='100' height='24' rx='12' fill='#22d3ff' stroke='#333'/>
+<text x='570.0' y='275.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Explorar</text>
+<rect x='630' y='260' width='120' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='690.0' y='275.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Pregunta anónima</text>
+<rect x='770' y='150' width='130' height='135' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='835.0' y='214.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Información</text>
+<text x='835.0' y='227.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>destacada</text>
+<rect x='520' y='305' width='185' height='90' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='612.5' y='347.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Cifras oficiales</text>
+<text x='612.5' y='360.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>INEGI / COESPO</text>
+<rect x='715' y='305' width='185' height='90' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='807.5' y='347.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Marco normativo</text>
+<text x='807.5' y='360.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>NOM-047 · LGDNNA</text>
+<rect x='520' y='405' width='380' height='75' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='439.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tabla: variables socioeconómicas</text>
+<text x='710.0' y='452.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>y geográficas (variable · situación · fuente)</text>
+<rect x='960' y='100' width='400' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='1160.0' y='91.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>3. Mapa de centros de salud</text>
+<rect x='960' y='100' width='400' height='34' rx='8' fill='#222'/>
+<rect x='970' y='107' width='58' height='20' fill='#fff'/>
+<text x='999' y='120.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='1080' y='120.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='980' y='150' width='250' height='26' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='1105.0' y='166.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Buscar por nombre o localidad</text>
+<rect x='980' y='186' width='250' height='200' fill='#ddd' stroke='#888' stroke-width='1'/>
+<line x1='980' y1='186' x2='1230' y2='386' stroke='#888'/><line x1='1230' y1='186' x2='980' y2='386' stroke='#888'/>
+<rect x='1035.0' y='275.0' width='140' height='22' fill='#fff'/>
+<text x='1105.0' y='289.85' text-anchor='middle' font-size='11' font-weight='700' fill='#333'>Mapa Leaflet + marcadores</text>
+<rect x='1240' y='186' width='100' height='200' fill='#ddd' stroke='#888' stroke-width='1'/>
+<rect x='1245' y='194' width='90' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='1290.0' y='209.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Mi ubicación</text>
+<rect x='1245' y='230' width='90' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1290.0' y='242.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Centro 1</text>
+<text x='1290.0' y='255.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>x.x km</text>
+<rect x='1245' y='268' width='90' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1290.0' y='280.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Centro 2</text>
+<text x='1290.0' y='293.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>x.x km</text>
+<rect x='1245' y='306' width='90' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1290.0' y='318.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Centro 3</text>
+<text x='1290.0' y='331.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>x.x km</text>
+<rect x='1245' y='344' width='90' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1290.0' y='356.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Centro 4</text>
+<text x='1290.0' y='369.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>x.x km</text>
+<rect x='980' y='400' width='115' height='80' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1037.5' y='437.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tarjeta de</text>
+<text x='1037.5' y='450.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>centro</text>
+<rect x='1105' y='400' width='115' height='80' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1162.5' y='437.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tarjeta de</text>
+<text x='1162.5' y='450.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>centro</text>
+<rect x='1230' y='400' width='115' height='80' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1287.5' y='437.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tarjeta de</text>
+<text x='1287.5' y='450.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>centro</text>
+<rect x='40' y='560' width='420' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='250.0' y='551.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>4. Estadística e impacto</text>
+<rect x='40' y='560' width='420' height='34' rx='8' fill='#222'/>
+<rect x='50' y='567' width='58' height='20' fill='#fff'/>
+<text x='79' y='580.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='160' y='580.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='60' y='610' width='88' height='55' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='104.0' y='634.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<text x='104.0' y='647.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>% adolescente</text>
+<rect x='157' y='610' width='88' height='55' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='201.0' y='634.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<text x='201.0' y='647.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>nacimientos</text>
+<rect x='254' y='610' width='88' height='55' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='298.0' y='634.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<text x='298.0' y='647.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>+pts estado</text>
+<rect x='351' y='610' width='88' height='55' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='395.0' y='634.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<text x='395.0' y='647.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>&lt; 15 años</text>
+<rect x='60' y='680' width='230' height='140' fill='#ddd' stroke='#888' stroke-width='1'/>
+<line x1='60' y1='680' x2='290' y2='820' stroke='#888'/><line x1='290' y1='680' x2='60' y2='820' stroke='#888'/>
+<rect x='105.0' y='739.0' width='140' height='22' fill='#fff'/>
+<text x='175.0' y='753.85' text-anchor='middle' font-size='11' font-weight='700' fill='#333'>Barras: % VV vs Edomex</text>
+<rect x='300' y='680' width='140' height='140' fill='#ddd' stroke='#888' stroke-width='1'/>
+<line x1='300' y1='680' x2='440' y2='820' stroke='#888'/><line x1='440' y1='680' x2='300' y2='820' stroke='#888'/>
+<rect x='300.0' y='739.0' width='140' height='22' fill='#fff'/>
+<text x='370.0' y='753.85' text-anchor='middle' font-size='11' font-weight='700' fill='#333'>Dona: edades</text>
+<rect x='60' y='830' width='380' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='250.0' y='858.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tabla de cifras con fuentes</text>
+<rect x='60' y='890' width='380' height='55' fill='#ddd' stroke='#888' stroke-width='1'/>
+<line x1='60' y1='890' x2='440' y2='945' stroke='#888'/><line x1='440' y1='890' x2='60' y2='945' stroke='#888'/>
+<rect x='180.0' y='906.5' width='140' height='22' fill='#fff'/>
+<text x='250.0' y='921.35' text-anchor='middle' font-size='11' font-weight='700' fill='#333'>Barras: aciertos por tema</text>
+<rect x='500' y='560' width='420' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='710.0' y='551.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>5. Cuestionario</text>
+<rect x='500' y='560' width='420' height='34' rx='8' fill='#222'/>
+<rect x='510' y='567' width='58' height='20' fill='#fff'/>
+<text x='539' y='580.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='620' y='580.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='520' y='610' width='380' height='26' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='626.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Aviso: sesión iniciada / inicia sesión para guardar</text>
+<rect x='520' y='646' width='380' height='14' fill='#cdeefa' stroke='#888' stroke-width='1'/>
+<text x='710' y='675.675' text-anchor='middle' font-size='10.5' font-weight='400' fill='#555'>Pregunta 3 de 10 · Contestadas 2 de 10</text>
+<rect x='520' y='685' width='380' height='30' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='703.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>3. ¿Pregunta…?</text>
+<rect x='520' y='725' width='380' height='28' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='742.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>○  A) Opción</text>
+<rect x='520' y='761' width='380' height='28' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='778.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>○  B) Opción</text>
+<rect x='520' y='797' width='380' height='28' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='814.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>○  C) Opción</text>
+<rect x='520' y='833' width='380' height='28' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='850.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>○  D) Opción</text>
+<rect x='520' y='880' width='100' height='24' rx='12' fill='#ddd' stroke='#333'/>
+<text x='570.0' y='895.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Anterior</text>
+<rect x='700' y='880' width='90' height='24' rx='12' fill='#22d3ff' stroke='#333'/>
+<text x='745.0' y='895.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Siguiente</text>
+<rect x='800' y='880' width='100' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='850.0' y='895.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Finalizar</text>
+<rect x='520' y='915' width='380' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='933.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Resultado: 8/10 · 80 % · explicaciones</text>
+<rect x='960' y='560' width='400' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='1160.0' y='551.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>6. Chat de orientación anónimo</text>
+<rect x='960' y='560' width='400' height='34' rx='8' fill='#222'/>
+<rect x='970' y='567' width='58' height='20' fill='#fff'/>
+<text x='999' y='580.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='1080' y='580.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='980' y='610' width='360' height='36' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1160.0' y='631.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Aviso: sin nombre · recibirás un folio</text>
+<rect x='980' y='656' width='175' height='26' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='1067.5' y='672.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Categoría ▾</text>
+<rect x='980' y='690' width='175' height='90' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='1067.5' y='738.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tu duda…</text>
+<rect x='980' y='790' width='175' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='1067.5' y='805.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Enviar anónimo</text>
+<rect x='980' y='824' width='175' height='60' fill='#e3f6ec' stroke='#888' stroke-width='1'/>
+<text x='1067.5' y='851.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Folio:</text>
+<text x='1067.5' y='864.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>VV-J4AUPN</text>
+<rect x='1165' y='656' width='175' height='26' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='1252.5' y='672.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>VV-XXXXXX   [Consultar]</text>
+<rect x='1190' y='695' width='150' height='50' fill='#eee' stroke='#888' stroke-width='1'/>
+<text x='1265.0' y='723.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tu pregunta</text>
+<rect x='1165' y='755' width='150' height='70' fill='#e3f6ec' stroke='#888' stroke-width='1'/>
+<text x='1240.0' y='787.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Respuesta del</text>
+<text x='1240.0' y='800.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>equipo</text>
+<rect x='40' y='1020' width='420' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='250.0' y='1011.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>7. Panel de Usuario (consulta y evaluaciones)</text>
+<rect x='40' y='1020' width='420' height='34' rx='8' fill='#222'/>
+<rect x='50' y='1027' width='58' height='20' fill='#fff'/>
+<text x='79' y='1040.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='160' y='1040.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='60' y='1070' width='250' height='40' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='185.0' y='1093.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Hola, Nombre · [USUARIO] Grupo</text>
+<rect x='320' y='1078' width='120' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='380.0' y='1093.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Cuestionario</text>
+<rect x='60' y='1120' width='88' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='104.0' y='1148.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<rect x='157' y='1120' width='88' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='201.0' y='1148.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<rect x='254' y='1120' width='88' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='298.0' y='1148.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<rect x='351' y='1120' width='88' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='395.0' y='1148.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>KPI</text>
+<rect x='60' y='1180' width='230' height='130' fill='#ddd' stroke='#888' stroke-width='1'/>
+<line x1='60' y1='1180' x2='290' y2='1310' stroke='#888'/><line x1='290' y1='1180' x2='60' y2='1310' stroke='#888'/>
+<rect x='105.0' y='1234.0' width='140' height='22' fill='#fff'/>
+<text x='175.0' y='1248.85' text-anchor='middle' font-size='11' font-weight='700' fill='#333'>Línea: mi avance</text>
+<rect x='300' y='1180' width='140' height='130' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='370.0' y='1222.4499999999998' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Consulta:</text>
+<text x='370.0' y='1235.6499999999999' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Normativa</text>
+<text x='370.0' y='1248.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Derechos</text>
+<text x='370.0' y='1262.0499999999997' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Mitos · Mapa</text>
+<text x='370.0' y='1275.2499999999998' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Estadística</text>
+<rect x='60' y='1320' width='380' height='85' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='250.0' y='1366.35' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Historial: # · fecha · aciertos · % · nivel</text>
+<rect x='500' y='1020' width='420' height='400' rx='8' fill='#fff' stroke='#333' stroke-width='2'/>
+<text x='710.0' y='1011.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>8. Panel de Administrador (gestión)</text>
+<rect x='500' y='1020' width='420' height='34' rx='8' fill='#222'/>
+<rect x='510' y='1027' width='58' height='20' fill='#fff'/>
+<text x='539' y='1040.15' text-anchor='middle' font-size='9' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='620' y='1040.85' text-anchor='middle' font-size='11' font-weight='700' fill='#3dff9a'>EducSex VV</text>
+<rect x='520' y='1070' width='380' height='30' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1088.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Panel de administración · [ADMIN]</text>
+<rect x='520.0' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='543.0' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Resumen</text>
+<rect x='567.5' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='590.5' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Chat</text>
+<rect x='615.0' y='1108' width='46' height='22' fill='#cdeefa' stroke='#888' stroke-width='1'/>
+<text x='638.0' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Centros</text>
+<rect x='662.5' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='685.5' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Mitos</text>
+<rect x='710.0' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='733.0' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Preguntas</text>
+<rect x='757.5' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='780.5' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Estad.</text>
+<rect x='805.0' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='828.0' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Evals</text>
+<rect x='852.5' y='1108' width='46' height='22' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='875.5' y='1122.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Usuarios</text>
+<rect x='520' y='1140' width='260' height='26' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='650.0' y='1156.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Buscar…</text>
+<rect x='790' y='1141' width='110' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='845.0' y='1156.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>+ Agregar</text>
+<rect x='520' y='1176' width='380' height='24' fill='#eee' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1191.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Nombre | Categoría | Localidad | Visible | ✎ 🗑</text>
+<rect x='520' y='1200' width='380' height='24' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1215.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>registro …                                   ✎ 🗑</text>
+<rect x='520' y='1224' width='380' height='24' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1239.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>registro …                                   ✎ 🗑</text>
+<rect x='520' y='1248' width='380' height='24' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1263.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>registro …                                   ✎ 🗑</text>
+<rect x='520' y='1272' width='380' height='24' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1287.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>registro …                                   ✎ 🗑</text>
+<rect x='520' y='1296' width='380' height='24' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1311.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>registro …                                   ✎ 🗑</text>
+<rect x='520' y='1320' width='380' height='24' fill='#fff' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1335.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>registro …                                   ✎ 🗑</text>
+<rect x='520' y='1350' width='380' height='55' fill='#f3ecfb' stroke='#888' stroke-width='1'/>
+<text x='710.0' y='1374.75' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Modal de edición (formulario</text>
+<text x='710.0' y='1387.95' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>genérico con validación)</text>
+<rect x='1000' y='1020' width='210' height='400' rx='22' fill='#fff' stroke='#333' stroke-width='3'/>
+<text x='1105' y='1011.25' text-anchor='middle' font-size='15' font-weight='700' fill='#111'>9. Vista móvil (responsiva)</text>
+<rect x='1008' y='1036' width='194' height='30' fill='#222'/>
+<rect x='1014' y='1041' width='46' height='20' fill='#fff'/>
+<text x='1037' y='1053.8' text-anchor='middle' font-size='8' font-weight='700' fill='#7a1f3d'>CECyTO</text>
+<text x='1180' y='1055.9' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>☰</text>
+<rect x='1018' y='1078' width='174' height='60' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1105.0' y='1111.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Título</text>
+<rect x='1018' y='1146' width='174' height='24' rx='12' fill='#22d3ff' stroke='#333'/>
+<text x='1105.0' y='1161.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Explorar temas</text>
+<rect x='1018' y='1176' width='174' height='24' rx='12' fill='#3dff9a' stroke='#333'/>
+<text x='1105.0' y='1191.675' text-anchor='middle' font-size='10.5' font-weight='700' fill='#111'>Pregunta anónima</text>
+<rect x='1018' y='1210' width='174' height='70' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1105.0' y='1248.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Información destacada</text>
+<rect x='1018' y='1288' width='84' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1060.0' y='1316.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tema</text>
+<rect x='1108' y='1288' width='84' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1150.0' y='1316.85' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tema</text>
+<rect x='1018' y='1346' width='174' height='50' fill='#ddd' stroke='#888' stroke-width='1'/>
+<text x='1105.0' y='1368.25' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>Tarjetas apiladas</text>
+<text x='1105.0' y='1381.45' text-anchor='middle' font-size='11' font-weight='400' fill='#333'>(col-12)</text>
+<circle cx='1180' cy='1392' r='13' fill='#3dff9a' stroke='#333'/>
+<text x='1105' y='1440.6499999999999' text-anchor='middle' font-size='11' font-weight='400' fill='#555'>Las columnas pasan a 1 por fila</text>
+<text x='1105' y='1453.85' text-anchor='middle' font-size='11' font-weight='400' fill='#555'>(Bootstrap col-12) y el menú</text>
+<text x='1105' y='1467.05' text-anchor='middle' font-size='11' font-weight='400' fill='#555'>se vuelve hamburguesa.</text>
+<text x='700' y='1504.2' text-anchor='middle' font-size='12' font-weight='400' fill='#555'>Paleta: fondo #070B14 · azul neón #22D3FF · verde neón #3DFF9A · guinda institucional CECyTO en logotipo · tipografía Segoe UI / system-ui</text>
+</svg>

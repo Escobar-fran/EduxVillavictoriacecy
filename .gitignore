@@ -1,0 +1,10 @@
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+# Python
+__pycache__/
+# Nunca subir claves privadas
+.env
+*.key

@@ -1,0 +1,66 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='960' height='1000' viewBox='0 0 960 1000' font-family='Segoe UI, Noto Sans, Arial, sans-serif'>
+<defs><marker id='f' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#222'/></marker></defs>
+<rect width='960' height='1000' fill='#fff'/>
+<text x='480.0' y='34' text-anchor='middle' font-size='22' font-weight='700' fill='#111'>Diagrama de flujo 2: Consulta de información y geolocalización de centros</text>
+<text x='480.0' y='56' text-anchor='middle' font-size='13' fill='#555'>Proceso: index.html (acceso público, sin cuenta)</text>
+<rect x='210.0' y='78.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='300' y='104.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Inicio</text>
+<polyline points='300,122 300,160' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='200.0' y='160.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='300' y='181.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Cargar contenido público</text>
+<text x='300' y='196.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(cargarContenidoPublico)</text>
+<path d='M575.0,164.0 a85.0,9 0 0,1 170,0 v42 a85.0,9 0 0,1 -170,0 z' fill='#fdecef' stroke='#7a1f3d' stroke-width='2'/>
+<path d='M575.0,164.0 a85.0,9 0 0,0 170,0' fill='none' stroke='#7a1f3d' stroke-width='2'/>
+<text x='660' y='186.0' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>centros_salud · mitos</text>
+<text x='660' y='200.4' text-anchor='middle' font-size='12' font-weight='400' fill='#111'>preguntas · estadísticas</text>
+<polyline points='400,185 575,185' fill='none' stroke='#222' stroke-width='1.7' stroke-dasharray='6 4' marker-end='url(#f)'/>
+<polyline points='300,210 300,250' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='300,250.0 405.0,290 300,330.0 195.0,290' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='300' y='286.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Respondió la</text>
+<text x='300' y='301.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>base de datos?</text>
+<polyline points='195,290 80,290 80,380' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='125' y='280' width='30' height='18' fill='#fff'/>
+<text x='140' y='293.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<rect x='10.0' y='380.0' width='140' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='80' y='401.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Usar datos locales</text>
+<text x='80' y='416.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>(datos.js)</text>
+<polyline points='80,430 80,470 175,470' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polyline points='300,330 300,445' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='303' y='342' width='30' height='18' fill='#fff'/>
+<text x='318' y='355.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='175.0' y='445.0' width='250' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='300' y='466.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Mostrar secciones: normativa,</text>
+<text x='300' y='481.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>derechos, mitos, mapa, estadística</text>
+<polyline points='300,495 300,535' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='216.0,535.0 400.0,535.0 384.0,585.0 200.0,585.0' fill='#f3ecfb' stroke='#7048a8' stroke-width='2'/>
+<text x='300' y='564.375' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Elegir sección / buscar</text>
+<polyline points='300,585 300,625' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polygon points='300,625.0 405.0,665 300,705.0 195.0,665' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='300' y='661.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Usar mi</text>
+<text x='300' y='676.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>ubicación?</text>
+<polyline points='405,665 660,665 660,715' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='505' y='655' width='30' height='18' fill='#fff'/>
+<text x='520' y='668.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<polygon points='660,715.0 765.0,755 660,795.0 555.0,755' fill='#fff6dc' stroke='#c08a00' stroke-width='2'/>
+<text x='660' y='751.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>¿Permiso de</text>
+<text x='660' y='766.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>geolocalización?</text>
+<polyline points='765,755 880,755 880,910 360,910 360,887' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='805' y='745' width='30' height='18' fill='#fff'/>
+<text x='820' y='758.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<polyline points='660,795 660,830' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='663' y='802' width='30' height='18' fill='#fff'/>
+<text x='678' y='815.2' text-anchor='middle' font-size='12' font-weight='700' fill='#12925a'>Sí</text>
+<rect x='545.0' y='825.0' width='230' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='660' y='846.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Calcular distancia (Haversine)</text>
+<text x='660' y='861.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>y ordenar centros</text>
+<polyline points='300,705 300,835' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='303' y='717' width='30' height='18' fill='#fff'/>
+<text x='318' y='730.2' text-anchor='middle' font-size='12' font-weight='700' fill='#c0392b'>No</text>
+<rect x='200.0' y='835.0' width='200' height='50' fill='#e6f4fa' stroke='#0b7fa3' stroke-width='2'/>
+<text x='300' y='856.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>Mostrar mapa (Leaflet) y</text>
+<text x='300' y='871.875' text-anchor='middle' font-size='12.5' font-weight='400' fill='#111'>lista de centros</text>
+<polyline points='545,850 400,850' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<polyline points='260,885 260,935' fill='none' stroke='#222' stroke-width='1.7' marker-end='url(#f)'/>
+<rect x='170.0' y='935.0' width='180' height='44' rx='22.0' fill='#e3f6ec' stroke='#12925a' stroke-width='2'/>
+<text x='260' y='961.55' text-anchor='middle' font-size='13' font-weight='700' fill='#111'>Fin</text>
+</svg>

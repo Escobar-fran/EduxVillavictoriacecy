@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EducSex Villa Victoria: información educativa sobre salud sexual y reproductiva para adolescentes y jóvenes de Villa Victoria, Estado de México.">
+  <title>EducSex Villa Victoria</title>
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Leaflet (mapa) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="assets/img/logo-educsex.svg" type="image/svg+xml">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menuPrincipal" data-bs-root-margin="0px 0px -60%">
+
+  <!-- Enlace para saltar al contenido (accesibilidad) -->
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ===================== ENCABEZADO Y MENÚ ===================== -->
+  <header>
+    <nav class="navbar navbar-expand-xxl navbar-dark fixed-top barra-nav" aria-label="Menú principal">
+      <div class="container-fluid">
+        <a class="navbar-brand marca" href="#inicio">
+          <span class="logo" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+          EducSex <span class="texto-neon-verde">Villa Victoria</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuColapsable"
+                aria-controls="menuColapsable" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuColapsable">
+          <ul class="navbar-nav ms-auto" id="menuPrincipal">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#normativa">Normativa</a></li>
+            <li class="nav-item"><a class="nav-link" href="#derechos">Derechos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#salud">Salud sexual</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mitos">Mitos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#directorio">Mapa de centros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#estadistica">Estadística</a></li>
+            <li class="nav-item"><a class="nav-link" href="#examen">Cuestionario</a></li>
+            <li class="nav-item"><a class="nav-link" href="#orientacion">Chat anónimo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#acerca">Acerca</a></li>
+          </ul>
+          <div id="cajaSesion" class="ms-xxl-3 my-2 my-xxl-0"></div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===================== INICIO ===================== -->
+    <section id="inicio" class="seccion seccion-hero" aria-labelledby="titulo-inicio">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7 animar">
+            <p class="etiqueta-neon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Villa Victoria, Estado de México</p>
+            <h1 id="titulo-inicio" class="titulo-hero">
+              Te damos la bienvenida a <span class="texto-neon-azul">EducSex</span> <span class="texto-neon-verde">Villa Victoria</span>
+            </h1>
+            <p class="lead">
+              Un espacio para adolescentes y jóvenes con información clara, respetuosa y basada en fuentes
+              sanitarias oficiales sobre salud sexual y reproductiva, y con pistas para encontrar apoyo cerca de ti.
+            </p>
+            <p>
+              Nuestro propósito es que tomes decisiones informadas sobre tu cuerpo, tus relaciones y tu salud.
+              Aquí no hay juicios: todas las dudas son válidas.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#salud" class="btn btn-neon-azul btn-lg"><i class="fa-solid fa-compass" aria-hidden="true"></i> Explorar temas</a>
+              <a href="#orientacion" class="btn btn-neon-verde btn-lg"><i class="fa-solid fa-user-secret" aria-hidden="true"></i> Pregunta anónima</a>
+              <a href="login.html" class="btn btn-outline-light btn-lg"><i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Iniciar sesión</a>
+            </div>
+          </div>
+          <div class="col-lg-5 animar">
+            <div class="tarjeta-destacada">
+              <h2 class="h5"><i class="fa-solid fa-circle-info texto-neon-azul" aria-hidden="true"></i> Información destacada</h2>
+              <ul class="lista-destacada">
+                <li><strong>Algunas infecciones de transmisión sexual no presentan síntomas.</strong> La única forma de saberlo es con pruebas en servicios de salud.</li>
+                <li><strong>El condón</strong>, usado correctamente en cada relación, es el único método que ayuda a prevenir embarazo e ITS al mismo tiempo.</li>
+                <li><strong>Tienes derecho</strong> a recibir información y atención de salud con respeto y confidencialidad.</li>
+                <li><strong>En una emergencia</strong> llama al <a href="tel:911">911</a>. Para apoyo emocional: Línea de la Vida <a href="tel:8009112000">800 911 2000</a> (24 horas).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjetas temáticas de acceso rápido -->
+        <h2 class="h4 mt-5 mb-3">Temas principales</h2>
+        <div class="row g-3" id="tarjetasInicio">
+          <div class="col-6 col-md-4 col-lg-2">
+            <a class="tarjeta-tema-rapida" href="#tema-pubertad"><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Pubertad</span></a>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <a class="tarjeta-tema-rapida" href="#tema-consentimiento"><i class="fa-solid fa-handshake" aria-hidden="true"></i><span>Consentimiento</span></a>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <a class="tarjeta-tema-rapida" href="#tema-its"><i class="fa-solid fa-shield-virus" aria-hidden="true"></i><span>Prevenir ITS</span></a>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <a class="tarjeta-tema-rapida" href="#tema-anticonceptivos"><i class="fa-solid fa-pills" aria-hidden="true"></i><span>Anticonceptivos</span></a>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <a class="tarjeta-tema-rapida" href="#tema-derechos"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i><span>Derechos</span></a>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <a class="tarjeta-tema-rapida" href="#tema-violencia"><i class="fa-solid fa-hand" aria-hidden="true"></i><span>Prevenir violencia</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NORMATIVA E INFORMACIÓN INSTITUCIONAL ===================== -->
+    <section id="normativa" class="seccion seccion-alterna" aria-labelledby="titulo-normativa">
+      <div class="container">
+        <h2 id="titulo-normativa" class="titulo-seccion"><i class="fa-solid fa-landmark" aria-hidden="true"></i> Normativa e información institucional</h2>
+        <p class="subtitulo-seccion">Embarazo adolescente en Villa Victoria según datos oficiales del INEGI, el Consejo Estatal de Población (COESPO) y el Grupo Estatal para la Prevención del Embarazo en Adolescentes (GEPEA) del Estado de México.</p>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-chart-column texto-neon-azul" aria-hidden="true"></i> ¿Qué dicen las cifras oficiales?</h3>
+              <ul class="lista-datos">
+                <li><strong>2020:</strong> en Villa Victoria se registraron <strong>424 nacimientos de madres de 10 a 19 años</strong> (3 de madres menores de 15 años). Representan el <strong>18.56 %</strong> de todos los nacimientos del municipio, frente al <strong>14.72 %</strong> del promedio del Estado de México.</li>
+                <li><strong>2023:</strong> <strong>402 nacimientos</strong> de madres adolescentes (<strong>17.75 %</strong>); <strong>7</strong> de ellos de niñas menores de 15 años.</li>
+                <li><strong>2019:</strong> el informe del GEPEA, en el que participa la Secretaría de Salud del Estado de México, reportó <strong>18.54 %</strong> para el municipio.</li>
+              </ul>
+              <p class="small texto-suave mb-2">Indicador: porcentaje de nacimientos registrados cuya madre tenía de 10 a 19 años (INEGI, Estadísticas de Natalidad, procesadas por COESPO). No es una tasa por cada mil mujeres.</p>
+              <p class="small mb-0">Fuentes:
+                <a href="https://coespo.edomex.gob.mx/sites/coespo.edomex.gob.mx/files/files/2022/EMBARAZO%20ADOLESCENTE%202020%20-%20DIGITAL.pdf" target="_blank" rel="noopener noreferrer">COESPO 2020</a> ·
+                <a href="https://coespo.edomex.gob.mx/sites/coespo.edomex.gob.mx/files/files/PDF/Embarazo_Adolescente_2023%20digital%20(1).pdf" target="_blank" rel="noopener noreferrer">COESPO 2023</a> ·
+                <a href="https://www.gob.mx/cms/uploads/attachment/file/628537/Informe_GEPEA_EDOMEX_FINAL.pdf" target="_blank" rel="noopener noreferrer">Informe GEPEA Edomex</a> ·
+                <a href="#estadistica">Ver gráficas</a></p>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-gavel texto-neon-verde" aria-hidden="true"></i> Marco normativo</h3>
+              <ul class="lista-datos">
+                <li><strong>Ley General de los Derechos de Niñas, Niños y Adolescentes</strong> (art. 50): obliga a las autoridades a dar atención en salud sexual y reproductiva y a prevenir el embarazo en niñas y adolescentes.</li>
+                <li><strong>NOM-047-SSA2-2015</strong>: atención a la salud del grupo de 10 a 19 años; incluye consejería y métodos anticonceptivos con confidencialidad.</li>
+                <li><strong>NOM-005-SSA2-1993</strong>: servicios de planificación familiar.</li>
+                <li><strong>NOM-046-SSA2-2005</strong>: atención a la violencia familiar y sexual. Todo embarazo en una niña menor de 15 años debe atenderse como posible caso de violencia sexual.</li>
+                <li><strong>ENAPEA</strong> (Estrategia Nacional para la Prevención del Embarazo en Adolescentes): metas para 2030 de erradicar los embarazos en niñas menores de 15 años y reducir a la mitad la fecundidad de 15 a 19 años.</li>
+              </ul>
+              <p class="small mb-0">Fuentes: <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDNNA.pdf" target="_blank" rel="noopener noreferrer">LGDNNA</a> ·
+                <a href="https://www.gob.mx/conapo/acciones-y-programas/estrategia-nacional-de-prevencion-del-embarazo-en-adolescentes-33454" target="_blank" rel="noopener noreferrer">ENAPEA (CONAPO)</a> ·
+                <a href="https://www.dof.gob.mx/" target="_blank" rel="noopener noreferrer">Diario Oficial de la Federación</a></p>
+            </article>
+          </div>
+        </div>
+
+        <h3 class="h5 mt-5 mb-3">Variables socioeconómicas y geográficas de mayor incidencia</h3>
+        <div class="table-responsive tabla-contenedor">
+          <table class="table table-dark table-striped align-middle">
+            <caption>Factores asociados al embarazo adolescente y su situación en Villa Victoria</caption>
+            <thead><tr><th scope="col">Variable</th><th scope="col">Situación en Villa Victoria</th><th scope="col">Fuente</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Pobreza y rezago social</th><td>Está entre los municipios con mayor rezago social del Estado de México (junto con San José del Rincón, Donato Guerra y San Felipe del Progreso) y entre los de mayor proporción de población rural en pobreza.</td><td>CIEPS Edomex; CONEVAL, Medición de pobreza municipal 2020</td></tr>
+              <tr><th scope="row">Ruralidad y dispersión geográfica</th><td>Municipio con muchas localidades rurales dispersas. La mayoría de sus unidades de salud públicas son rurales de consulta externa, por lo que muchas jóvenes viven lejos de un hospital.</td><td>INEGI, Censo 2020; Catálogo CLUES (Secretaría de Salud)</td></tr>
+              <tr><th scope="row">Población</th><td>108,196 habitantes en 2020; 50.9 % mujeres.</td><td>INEGI, Censo de Población y Vivienda 2020</td></tr>
+              <tr><th scope="row">Población indígena</th><td>El mazahua es la lengua indígena más hablada del municipio. Hace falta información de salud en lengua materna y con enfoque intercultural.</td><td>INEGI, Censo 2020 (vía DataMéxico)</td></tr>
+              <tr><th scope="row">Escolaridad y uniones tempranas</th><td>A nivel nacional, el embarazo adolescente es más frecuente cuando hay abandono escolar, uniones o matrimonios tempranos y menor acceso a anticonceptivos. Estos factores coinciden con el perfil rural del municipio.</td><td>INEGI, ENADID; ENAPEA</td></tr>
+              <tr><th scope="row">Región</th><td>Villa Victoria pertenece a la región noroeste del estado (zona mazahua) y su porcentaje de nacimientos de madres adolescentes supera el promedio estatal en casi 4 puntos.</td><td>COESPO 2020 y 2023</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small texto-suave">Las variables de escolaridad y uniones tempranas son factores asociados a nivel nacional; no hay una medición municipal publicada. Datos revisados el 30 de noviembre de 2026.</p>
+      </div>
+    </section>
+
+    <!-- ===================== DERECHOS E IMPACTO ===================== -->
+    <section id="derechos" class="seccion" aria-labelledby="titulo-derechos">
+      <div class="container">
+        <h2 id="titulo-derechos" class="titulo-seccion"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Derechos sexuales y reproductivos</h2>
+        <p class="subtitulo-seccion">Basado en la Cartilla de Derechos Sexuales de Adolescentes y Jóvenes (Secretaría de Salud, CNDH y organizaciones juveniles).</p>
+        <div class="row g-3 mb-5">
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-user-shield" aria-hidden="true"></i><h3 class="h6">Decidir sobre mi cuerpo</h3><p>Decidir de forma libre e informada sobre mi cuerpo y mi sexualidad, sin presiones.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-book-open" aria-hidden="true"></i><h3 class="h6">Información y educación</h3><p>Recibir información completa, científica y laica, y educación integral en sexualidad.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-hospital-user" aria-hidden="true"></i><h3 class="h6">Servicios de salud confidenciales</h3><p>Ser atendida o atendido en servicios de salud sexual y reproductiva con respeto, privacidad y sin discriminación.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-hand" aria-hidden="true"></i><h3 class="h6">Vivir sin violencia</h3><p>Vivir libre de violencia sexual, acoso y coerción. Nadie puede obligarte.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-baby-carriage" aria-hidden="true"></i><h3 class="h6">Libertad reproductiva</h3><p>Decidir si quiero tener hijas o hijos, cuántos y cuándo, con acceso a métodos anticonceptivos.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-lock" aria-hidden="true"></i><h3 class="h6">Intimidad y vida privada</h3><p>Que se respete mi intimidad y la confidencialidad de mi información de salud.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-equals" aria-hidden="true"></i><h3 class="h6">Igualdad y no discriminación</h3><p>Sin discriminación por edad, género, orientación sexual, origen étnico o condición social.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="tarjeta-derecho"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i><h3 class="h6">Participar</h3><p>Participar en las decisiones y programas públicos que afectan a las y los jóvenes.</p></div></div>
+        </div>
+
+        <h3 class="h4 mb-3"><i class="fa-solid fa-route texto-neon-verde" aria-hidden="true"></i> Impacto del embarazo temprano</h3>
+        <div class="row g-4 mb-5">
+          <div class="col-md-4"><article class="tarjeta-neon h-100"><h4 class="h6 texto-neon-azul">Metas personales</h4><p class="mb-0">Con frecuencia obliga a dejar la escuela o a posponer planes. Las madres adolescentes tienen menos probabilidad de terminar el bachillerato, y muchas veces las responsabilidades de cuidado recaen solo en ellas.</p></article></div>
+          <div class="col-md-4"><article class="tarjeta-neon h-100"><h4 class="h6 texto-neon-azul">Metas profesionales</h4><p class="mb-0">Una menor escolaridad reduce el acceso a empleos formales y mejor pagados. UNFPA estima que el embarazo adolescente reduce los ingresos a lo largo de la vida y aumenta la pobreza de los hogares.</p></article></div>
+          <div class="col-md-4"><article class="tarjeta-neon h-100"><h4 class="h6 texto-neon-azul">Bienestar socioemocional</h4><p class="mb-0">Puede provocar estrés, ansiedad, depresión, aislamiento y estigma. Además, el embarazo en menores de 15 años tiene mayores riesgos para la salud de la madre y del bebé.</p></article></div>
+        </div>
+        <p class="small">Fuentes: <a href="https://www.who.int/es/news-room/fact-sheets/detail/adolescent-pregnancy" target="_blank" rel="noopener noreferrer">OMS — Embarazo en la adolescencia</a> ·
+          <a href="https://mexico.unfpa.org/es" target="_blank" rel="noopener noreferrer">UNFPA México</a> ·
+          <a href="https://www.gob.mx/conapo/acciones-y-programas/estrategia-nacional-de-prevencion-del-embarazo-en-adolescentes-33454" target="_blank" rel="noopener noreferrer">ENAPEA</a></p>
+
+        <article class="tarjeta-neon tarjeta-imss mt-4">
+          <div class="row g-3 align-items-center">
+            <div class="col-md-8">
+              <h3 class="h5"><i class="fa-solid fa-hospital texto-neon-verde" aria-hidden="true"></i> IMSS-Bienestar en Villa Victoria</h3>
+              <p>IMSS-Bienestar opera en el municipio las <strong>Unidades Médicas Rurales de San Luis La Gavia y Loma de San José</strong> (Catálogo CLUES). En sus unidades rurales funcionan los <strong>Centros de Atención Rural al Adolescente (CARA)</strong>, donde jóvenes de 10 a 19 años reciben, sin costo, orientación sobre salud sexual y reproductiva, métodos anticonceptivos, prevención de violencia y actividades grupales.</p>
+              <p class="mb-0 small texto-suave">Pregunta en tu unidad si cuenta con CARA y en qué horario atiende. El contenido de este apartado se revisará junto con el personal de IMSS-Bienestar de Villa Victoria.</p>
+            </div>
+            <div class="col-md-4 text-md-end">
+              <a href="#directorio" class="btn btn-neon-verde"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Ver centros en el mapa</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== SALUD SEXUAL (TEMAS) ===================== -->
+    <section id="salud" class="seccion seccion-alterna" aria-labelledby="titulo-salud">
+      <div class="container">
+        <h2 id="titulo-salud" class="titulo-seccion"><i class="fa-solid fa-book-medical" aria-hidden="true"></i> Salud sexual y reproductiva</h2>
+        <p class="subtitulo-seccion">Temas explicados con lenguaje sencillo. Pulsa “Leer más” para ver el contenido completo, recomendaciones y fuentes.</p>
+
+        <!-- Buscador de temas -->
+        <form class="buscador" role="search" aria-label="Buscar temas" id="formBuscador">
+          <label for="campoBusqueda" class="form-label">Buscar en temas y mitos</label>
+          <div class="input-group">
+            <span class="input-group-text" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <input type="search" class="form-control" id="campoBusqueda" placeholder="Ej.: condón, pubertad, consentimiento" autocomplete="off" aria-describedby="estadoBusqueda">
+            <button class="btn btn-outline-light" type="button" id="btnLimpiarBusqueda">Limpiar</button>
+          </div>
+          <p id="estadoBusqueda" class="estado-busqueda" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Las tarjetas de temas se generan desde script.js -->
+        <div class="row g-4" id="contenedorTemas"></div>
+      </div>
+    </section>
+
+    <!-- ===================== MITOS Y REALIDADES ===================== -->
+    <section id="mitos" class="seccion" aria-labelledby="titulo-mitos">
+      <div class="container">
+        <h2 id="titulo-mitos" class="titulo-seccion"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Mitos y realidades</h2>
+        <p class="subtitulo-seccion">Lee cada mito y pulsa el botón para revelar lo que dicen las fuentes de salud.</p>
+        <div class="row g-4" id="contenedorMitos"></div>
+        <p id="estadoMitos" class="estado-busqueda" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ===================== PREGUNTAS FRECUENTES ===================== -->
+    <section id="faq" class="seccion" aria-labelledby="titulo-faq">
+      <div class="container">
+        <h2 id="titulo-faq" class="titulo-seccion"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Preguntas frecuentes</h2>
+        <p class="subtitulo-seccion">Respuestas breves a dudas comunes. No sustituyen una consulta con personal de salud.</p>
+
+        <div class="accordion acordeon-neon" id="acordeonFaq">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="faq-h1">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
+                ¿Puedo ir sola, solo o sole al centro de salud a pedir información?
+              </button>
+            </h3>
+            <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#acordeonFaq">
+              <div class="accordion-body">
+                Las y los adolescentes tienen derecho a recibir información y orientación en salud sexual y reproductiva.
+                Puedes acudir a tu centro de salud y preguntar por orientación para adolescentes. Si te piden algún requisito,
+                pregúntalo con confianza. <em>Recomendación: confirma con la unidad los requisitos de atención.</em>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="faq-h2">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
+                ¿Con una sola relación sexual sin protección puede haber embarazo?
+              </button>
+            </h3>
+            <div id="faq-c2" class="accordion-collapse collapse" aria-labelledby="faq-h2" data-bs-parent="#acordeonFaq">
+              <div class="accordion-body">
+                Sí. Puede ocurrir un embarazo desde la primera relación sexual con penetración vaginal sin protección.
+                Si eso pasó, acude pronto a un servicio de salud: la anticoncepción de emergencia funciona mejor mientras antes se use.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="faq-h3">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
+                ¿Cómo sé si tengo una infección de transmisión sexual?
+              </button>
+            </h3>
+            <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#acordeonFaq">
+              <div class="accordion-body">
+                Muchas ITS no presentan síntomas. Solo personal de salud puede indicar las pruebas adecuadas.
+                Si tuviste relaciones sin protección o notas cambios (flujo, ardor, llagas, verrugas), acude a consulta.
+                Esta página <strong>no hace diagnósticos</strong>.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="faq-h4">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
+                ¿Qué hago si alguien me presiona para tener relaciones?
+              </button>
+            </h3>
+            <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#acordeonFaq">
+              <div class="accordion-body">
+                Nadie tiene derecho a presionarte. Puedes decir que no, en cualquier momento, aunque antes hayas dicho que sí.
+                Habla con una persona adulta de confianza. Si estás en peligro, llama al <a href="tel:911">911</a>.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="faq-h5">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
+                ¿Es normal que mi cuerpo cambie distinto que el de mis amistades?
+              </button>
+            </h3>
+            <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#acordeonFaq">
+              <div class="accordion-body">
+                Sí. La pubertad empieza y avanza a ritmos diferentes en cada persona. Si tienes dudas o algo te preocupa,
+                consulta a personal de salud.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="faq-h6">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
+                ¿Esta página guarda lo que escribo?
+              </button>
+            </h3>
+            <div id="faq-c6" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#acordeonFaq">
+              <div class="accordion-body">
+                No. Los formularios son demostrativos y no envían datos. El asistente y el examen no guardan tus mensajes ni respuestas:
+                todo se borra al recargar o cerrar la página.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RECURSOS CONFIABLES ===================== -->
+    <section id="recursos" class="seccion seccion-alterna" aria-labelledby="titulo-recursos">
+      <div class="container">
+        <h2 id="titulo-recursos" class="titulo-seccion"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Recursos confiables</h2>
+        <p class="subtitulo-seccion">Fuentes sanitarias oficiales. Los enlaces abren en una pestaña nueva. Última revisión de enlaces: <time datetime="2026-10-26">26/10/2026</time>.</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-hospital texto-neon-azul" aria-hidden="true"></i> Secretaría de Salud</h3>
+              <p>Información oficial del Gobierno de México sobre salud y programas públicos.</p>
+              <a class="btn btn-neon-azul btn-sm" href="https://www.gob.mx/salud" target="_blank" rel="noopener noreferrer">Visitar gob.mx/salud <span class="visually-hidden">(abre en pestaña nueva)</span></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-ribbon texto-neon-azul" aria-hidden="true"></i> CENSIDA</h3>
+              <p>Centro Nacional para la Prevención y el Control del VIH y el sida.</p>
+              <a class="btn btn-neon-azul btn-sm" href="https://www.gob.mx/censida" target="_blank" rel="noopener noreferrer">Visitar gob.mx/censida <span class="visually-hidden">(abre en pestaña nueva)</span></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-earth-americas texto-neon-azul" aria-hidden="true"></i> Organización Mundial de la Salud</h3>
+              <p>Datos y notas descriptivas sobre salud sexual, ITS y anticoncepción.</p>
+              <a class="btn btn-neon-azul btn-sm" href="https://www.who.int/es/health-topics/sexual-health" target="_blank" rel="noopener noreferrer">Visitar OMS <span class="visually-hidden">(abre en pestaña nueva)</span></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-people-group texto-neon-azul" aria-hidden="true"></i> UNFPA México</h3>
+              <p>Fondo de Población de las Naciones Unidas: derechos y salud sexual y reproductiva.</p>
+              <a class="btn btn-neon-azul btn-sm" href="https://mexico.unfpa.org/es" target="_blank" rel="noopener noreferrer">Visitar UNFPA México <span class="visually-hidden">(abre en pestaña nueva)</span></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-house-medical texto-neon-azul" aria-hidden="true"></i> Instituto de Salud del Estado de México</h3>
+              <p>Servicios de salud públicos en el Estado de México (ISEM).</p>
+              <a class="btn btn-neon-azul btn-sm" href="https://salud.edomex.gob.mx/isem/" target="_blank" rel="noopener noreferrer">Visitar ISEM <span class="visually-hidden">(abre en pestaña nueva)</span></a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="tarjeta-neon h-100">
+              <h3 class="h5"><i class="fa-solid fa-phone texto-neon-verde" aria-hidden="true"></i> Líneas de ayuda</h3>
+              <p><strong>Emergencias:</strong> <a href="tel:911">911</a><br>
+                 <strong>Línea de la Vida</strong> (salud mental, adicciones, crisis): <a href="tel:8009112000">800 911 2000</a>, gratuita, 24 horas.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DIRECTORIO LOCAL ===================== -->
+    <section id="directorio" class="seccion" aria-labelledby="titulo-directorio">
+      <div class="container">
+        <h2 id="titulo-directorio" class="titulo-seccion"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Encuentra orientación y servicios de salud en Villa Victoria</h2>
+        <p class="subtitulo-seccion">Lugares públicos donde puedes solicitar información y atención de salud.</p>
+
+        <div class="aviso-revision" role="note">
+          <i class="fa-solid fa-database" aria-hidden="true"></i>
+          <div>
+            <strong>Origen de los datos:</strong> nombres, localidades y tipo de unidad provienen del
+            <a href="http://www.dgis.salud.gob.mx/contenidos/intercambio/clues_gobmx.html" target="_blank" rel="noopener noreferrer">Catálogo de Clave Única de Establecimientos de Salud (CLUES) de la Secretaría de Salud</a>
+            (cierre 2019, unidades “en operación”). Calles, horarios y teléfonos no estaban disponibles en fuentes oficiales consultadas y se
+            muestran como <em>“Información pendiente de verificación”</em>. Las imágenes son <strong>ilustraciones</strong>, no fotografías de los lugares.
+            Llama o acude antes para confirmar servicios y horarios.
+          </div>
+        </div>
+
+        <div class="row g-3 align-items-end mb-3">
+          <div class="col-md-6">
+            <label for="buscadorDirectorio" class="form-label">Buscar por nombre, categoría o localidad</label>
+            <input type="search" id="buscadorDirectorio" class="form-control" placeholder="Ej.: Palizada, hospital, psicológico" autocomplete="off" aria-describedby="estadoDirectorio">
+          </div>
+          <div class="col-md-6 text-md-end">
+            <button type="button" class="btn btn-neon-verde" id="btnAyudaServicio">
+              <i class="fa-solid fa-robot" aria-hidden="true"></i> ¿Necesitas ayuda para encontrar un servicio?
+            </button>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-lg-8">
+            <div id="mapaCentros" class="mapa-centros" role="region" aria-label="Mapa de centros de salud de Villa Victoria"></div>
+            <p class="small texto-suave mt-2 mb-0">Los puntos marcan el centro aproximado de cada localidad (OpenStreetMap), no la entrada del establecimiento. Confirma la dirección antes de ir.</p>
+          </div>
+          <div class="col-lg-4">
+            <div class="tarjeta-neon h-100">
+              <h3 class="h6"><i class="fa-solid fa-location-crosshairs texto-neon-verde" aria-hidden="true"></i> Centros cercanos a ti</h3>
+              <button type="button" class="btn btn-neon-verde btn-sm mb-2" id="btnMiUbicacion"><i class="fa-solid fa-location-arrow" aria-hidden="true"></i> Usar mi ubicación</button>
+              <p id="estadoUbicacion" class="small" role="status" aria-live="polite">Tu ubicación solo se usa en tu navegador; no se envía ni se guarda.</p>
+              <ul id="listaCercanos" class="lista-cercanos"></ul>
+            </div>
+          </div>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar por categoría" id="filtrosDirectorio"></div>
+        <p id="estadoDirectorio" class="estado-busqueda" role="status" aria-live="polite"></p>
+        <div class="row g-4" id="contenedorDirectorio"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ESTADÍSTICA E IMPACTO ===================== -->
+    <section id="estadistica" class="seccion seccion-alterna" aria-labelledby="titulo-estadistica">
+      <div class="container">
+        <h2 id="titulo-estadistica" class="titulo-seccion"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Estadística e impacto</h2>
+        <p class="subtitulo-seccion">Datos oficiales del municipio y resultados anónimos de las personas que usan EducSex.</p>
+        <div class="row g-3 mb-4" id="kpisOficiales"></div>
+        <div class="row g-4">
+          <div class="col-lg-7"><div class="tarjeta-neon"><h3 class="h6">Porcentaje de nacimientos de madres adolescentes</h3><div class="caja-grafica"><canvas id="graficaPorcentaje" aria-label="Gráfica de barras: porcentaje de nacimientos de madres adolescentes en Villa Victoria y el Estado de México" role="img"></canvas></div></div></div>
+          <div class="col-lg-5"><div class="tarjeta-neon"><h3 class="h6">Nacimientos de madres adolescentes por edad</h3><div class="caja-grafica"><canvas id="graficaEdades" aria-label="Gráfica de dona: madres de 15 a 19 años y menores de 15 años" role="img"></canvas></div></div></div>
+        </div>
+        <div class="table-responsive tabla-contenedor mt-4">
+          <table class="table table-dark table-striped align-middle">
+            <caption>Nacimientos registrados de madres de 10 a 19 años</caption>
+            <thead><tr><th scope="col">Año</th><th scope="col">Ámbito</th><th scope="col">Total</th><th scope="col">Menores de 15</th><th scope="col">15 a 19</th><th scope="col">% del total de nacimientos</th><th scope="col">Fuente</th></tr></thead>
+            <tbody id="tablaEstadisticas"></tbody>
+          </table>
+        </div>
+
+        <h3 class="h5 mt-5 mb-3"><i class="fa-solid fa-users texto-neon-verde" aria-hidden="true"></i> Impacto de EducSex en la comunidad</h3>
+        <div class="row g-3 mb-4" id="kpisComunidad"></div>
+        <div class="tarjeta-neon" id="contenedorGraficaTemas"><h4 class="h6">Porcentaje de aciertos por tema en los cuestionarios</h4><div class="caja-grafica"><canvas id="graficaTemas" aria-label="Gráfica de barras horizontales: aciertos por tema" role="img"></canvas></div></div>
+        <p class="small texto-suave mt-2">Resultados agregados: no se muestra ningún nombre ni respuesta individual.</p>
+      </div>
+    </section>
+
+    <!-- ===================== ASISTENTE VIRTUAL (presentación) ===================== -->
+    <section id="asistente" class="seccion" aria-labelledby="titulo-asistente">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 id="titulo-asistente" class="titulo-seccion"><i class="fa-solid fa-robot" aria-hidden="true"></i> Asistente virtual EduSex AI</h2>
+            <p class="subtitulo-seccion">Tu asistente de información y orientación.</p>
+            <p>
+              EduSex AI responde preguntas frecuentes usando respuestas previamente preparadas por categorías y palabras clave.
+              <strong>No está conectado a una inteligencia artificial externa</strong>, no guarda tus mensajes y no hace diagnósticos.
+            </p>
+            <button type="button" class="btn btn-neon-azul btn-lg" id="btnAbrirAsistenteSeccion">
+              <i class="fa-solid fa-comments" aria-hidden="true"></i> Abrir EduSex AI
+            </button>
+          </div>
+          <div class="col-lg-4 text-center" aria-hidden="true">
+            <i class="fa-solid fa-robot icono-gigante"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXAMEN ===================== -->
+    <section id="examen" class="seccion" aria-labelledby="titulo-examen">
+      <div class="container">
+        <h2 id="titulo-examen" class="titulo-seccion"><i class="fa-solid fa-clipboard-question" aria-hidden="true"></i> Pon a prueba tus conocimientos</h2>
+        <p class="subtitulo-seccion">Descubre cuánto sabes sobre salud sexual y relaciones saludables.</p>
+
+        <p id="avisoGuardadoExamen" class="alerta-neon mb-3"></p>
+        <div class="tarjeta-neon" id="zonaExamen">
+          <!-- Progreso -->
+          <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+            <span id="indicadorPregunta" class="fw-semibold">Pregunta 1 de 10</span>
+            <span id="indicadorContestadas">Contestadas: 0 de 10</span>
+          </div>
+          <div class="progress barra-progreso mb-4" role="progressbar" aria-label="Avance del examen" id="barraExamen"
+               aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" id="barraExamenRelleno" style="width: 0%"></div>
+          </div>
+
+          <!-- Pregunta actual (generada desde script.js) -->
+          <div id="contenedorPregunta" aria-live="polite"></div>
+
+          <!-- Aviso de preguntas pendientes -->
+          <div id="avisoPendientes" class="alerta-neon d-none" role="alert" tabindex="-1"></div>
+
+          <!-- Navegación -->
+          <div class="d-flex flex-wrap gap-2 justify-content-between mt-4">
+            <button type="button" class="btn btn-outline-light" id="btnAnterior"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Anterior</button>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="btn btn-neon-azul" id="btnSiguiente">Siguiente <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+              <button type="button" class="btn btn-neon-verde" id="btnFinalizar"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> Finalizar examen</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resultados (generados desde script.js) -->
+        <div id="zonaResultados" class="d-none" tabindex="-1" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ORIENTACIÓN Y CONTACTO ===================== -->
+    <section id="orientacion" class="seccion seccion-alterna" aria-labelledby="titulo-orientacion">
+      <div class="container">
+        <h2 id="titulo-orientacion" class="titulo-seccion"><i class="fa-solid fa-user-secret" aria-hidden="true"></i> Chat de orientación anónimo</h2>
+        <div class="alerta-neon mb-4" role="note">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          Escribe tu duda <strong>sin dar tu nombre</strong>. Recibirás un <strong>folio</strong>; con él podrás leer la respuesta del equipo de orientación.
+          No se guarda tu nombre, correo ni ubicación. No escribas datos que permitan identificarte. En una emergencia llama al <a href="tel:911">911</a>.
+        </div>
+
+        <div class="row g-4">
+          <!-- Formulario de orientación -->
+          <div class="col-lg-6">
+            <form class="tarjeta-neon" id="formOrientacion" novalidate aria-labelledby="titulo-form-orientacion">
+              <h3 class="h5" id="titulo-form-orientacion"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enviar pregunta anónima</h3>
+              <div class="mb-3">
+                <label for="oriCategoria" class="form-label">Categoría <span aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span></label>
+                <select id="oriCategoria" class="form-select" required aria-describedby="oriCategoriaError">
+                  <option value="">Elige una categoría</option>
+                  <option>Información general</option>
+                  <option>Salud sexual</option>
+                  <option>Anticonceptivos</option>
+                  <option>Prevención de infecciones</option>
+                  <option>Relaciones saludables</option>
+                  <option>Derechos sexuales</option>
+                  <option>Otro tema</option>
+                </select>
+                <div class="invalid-feedback" id="oriCategoriaError"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Selecciona una categoría.</div>
+              </div>
+              <div class="mb-3">
+                <label for="oriDuda" class="form-label">Tu duda <span aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span></label>
+                <textarea id="oriDuda" class="form-control" rows="4" required minlength="10" maxlength="500" aria-describedby="oriDudaAyuda oriDudaError"></textarea>
+                <div id="oriDudaAyuda" class="form-text">Mínimo 10 caracteres. No incluyas tu nombre completo, dirección ni datos íntimos.</div>
+                <div class="invalid-feedback" id="oriDudaError"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Escribe tu duda (mínimo 10 caracteres).</div>
+              </div>
+              <button type="submit" class="btn btn-neon-verde"><i class="fa-solid fa-user-secret" aria-hidden="true"></i> Enviar de forma anónima</button>
+              <div id="resultadoOrientacion" class="mt-3" role="status" aria-live="polite"></div>
+            </form>
+            <form class="tarjeta-neon mt-4" id="formFolio" novalidate aria-labelledby="titulo-form-folio">
+              <h3 class="h5" id="titulo-form-folio"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Consultar respuesta con mi folio</h3>
+              <div class="input-group mb-2">
+                <label for="campoFolio" class="visually-hidden">Folio</label>
+                <input type="text" id="campoFolio" class="form-control text-uppercase" placeholder="VV-XXXXXX" maxlength="9" autocomplete="off">
+                <button type="submit" class="btn btn-neon-azul">Consultar</button>
+              </div>
+              <div id="resultadoFolio" class="conversacion-folio" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Formulario de contacto -->
+          <div class="col-lg-6">
+            <form class="tarjeta-neon h-100" id="formContacto" novalidate aria-labelledby="titulo-form-contacto">
+              <h3 class="h5" id="titulo-form-contacto">Formulario de contacto</h3>
+              <div class="mb-3">
+                <label for="conNombre" class="form-label">Nombre o alias (opcional)</label>
+                <input type="text" id="conNombre" class="form-control" maxlength="40" autocomplete="nickname">
+              </div>
+              <div class="mb-3">
+                <label for="conCorreo" class="form-label">Correo electrónico (opcional)</label>
+                <input type="email" id="conCorreo" class="form-control" autocomplete="email" aria-describedby="conCorreoError">
+                <div class="invalid-feedback" id="conCorreoError"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Escribe un correo válido, por ejemplo nombre@dominio.com, o déjalo vacío.</div>
+              </div>
+              <div class="mb-3">
+                <label for="conTema" class="form-label">Tema <span aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span></label>
+                <select id="conTema" class="form-select" required aria-describedby="conTemaError">
+                  <option value="">Elige un tema</option>
+                  <option>Sugerencia sobre la página</option>
+                  <option>Error en un contenido</option>
+                  <option>Actualizar un dato del directorio</option>
+                  <option>Otro</option>
+                </select>
+                <div class="invalid-feedback" id="conTemaError"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Selecciona un tema.</div>
+              </div>
+              <div class="mb-3">
+                <label for="conMensaje" class="form-label">Mensaje <span aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span></label>
+                <textarea id="conMensaje" class="form-control" rows="4" required minlength="10" maxlength="800" aria-describedby="conMensajeError"></textarea>
+                <div class="invalid-feedback" id="conMensajeError"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Escribe un mensaje de al menos 10 caracteres.</div>
+              </div>
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="conPrivacidad" aria-describedby="conPrivacidadError conPrivacidadTexto">
+                <label class="form-check-label" for="conPrivacidad">He leído el aviso de privacidad (obligatorio si escribes un correo).</label>
+                <p id="conPrivacidadTexto" class="form-text">Aviso de privacidad (demostrativo): esta página no envía, almacena ni comparte los datos escritos en los formularios.</p>
+                <div class="invalid-feedback" id="conPrivacidadError"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Si escribes un correo, debes aceptar el aviso de privacidad.</div>
+              </div>
+              <button type="submit" class="btn btn-neon-azul">Validar mensaje</button>
+              <div id="resultadoContacto" class="mt-3" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRUEBAS DE USABILIDAD ===================== -->
+    <section id="pruebas" class="seccion" aria-labelledby="titulo-pruebas">
+      <div class="container">
+        <h2 id="titulo-pruebas" class="titulo-seccion"><i class="fa-solid fa-list-check" aria-hidden="true"></i> Pruebas de usabilidad</h2>
+        <p class="subtitulo-seccion">
+          Plan de pruebas. Todas inician en estado <strong>“Pendiente”</strong>: el resultado obtenido debe registrarse después de ejecutarlas con personas usuarias.
+          Estados posibles: Pendiente, Aprobada, Requiere corrección.
+        </p>
+        <div class="table-responsive tabla-contenedor">
+          <table class="table table-dark table-striped align-middle tabla-pruebas">
+            <caption>Tabla de pruebas de usabilidad de EducSex Villa Victoria</caption>
+            <thead>
+              <tr>
+                <th scope="col">N.º</th>
+                <th scope="col">Funcionalidad evaluada</th>
+                <th scope="col">Procedimiento</th>
+                <th scope="col">Resultado esperado</th>
+                <th scope="col">Resultado obtenido</th>
+                <th scope="col">Estado</th>
+                <th scope="col">Observaciones</th>
+              </tr>
+            </thead>
+            <tbody id="cuerpoPruebas"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ACERCA DEL PROYECTO ===================== -->
+    <section id="acerca" class="seccion seccion-alterna" aria-labelledby="titulo-acerca">
+      <div class="container">
+        <h2 id="titulo-acerca" class="titulo-seccion"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Acerca del proyecto</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <dl class="tarjeta-neon h-100 lista-acerca">
+              <dt>Nombre</dt><dd>EducSex Villa Victoria</dd>
+              <dt>Localidad</dt><dd>Villa Victoria, Estado de México</dd>
+              <dt>Objetivo general</dt><dd>Ofrecer a adolescentes y jóvenes información confiable, clara y accesible sobre salud sexual y reproductiva, y facilitar el acceso a recursos de apoyo.</dd>
+              <dt>Público</dt><dd>Adolescentes y jóvenes del municipio, así como docentes y familias.</dd>
+              <dt>Institución</dt><dd>CECyTO · Módulo profesional “Implementa Aplicaciones Web”</dd>
+              <dt>Tecnologías</dt><dd>HTML5, CSS3, JavaScript, Bootstrap 5, Supabase (PostgreSQL + Auth), Leaflet/OpenStreetMap, Chart.js y Font Awesome.</dd>
+              <dt>Integrantes</dt><dd id="integrantes">Ver portada del documento PDF del equipo.</dd>
+            </dl>
+          </div>
+          <div class="col-md-6">
+            <div class="tarjeta-neon h-100">
+              <h3 class="h5">Alcance</h3>
+              <p>Inicio de sesión con roles (administración y usuario), normativa e información oficial sobre embarazo adolescente, derechos sexuales y reproductivos, mitos y realidades, mapa con geolocalización de centros de salud, chat de orientación anónimo, cuestionario con historial, módulo de estadística e impacto y plan de pruebas.</p>
+              <h3 class="h5">Limitaciones</h3>
+              <ul>
+                <li>Los contenidos no han sido revisados aún por personal de salud ni docentes.</li>
+                <li>El directorio tiene datos parciales: calles, horarios y teléfonos pendientes de verificación.</li>
+                <li>Las respuestas del chat anónimo las escribe el equipo administrador; no son atención médica.</li>
+                <li>El asistente no usa inteligencia artificial externa y no diagnostica.</li>
+                <li>No sustituye la atención médica ni la orientación profesional.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="logos-pie mb-2">
+            <img src="assets/img/logo-educsex.svg" alt="Logotipo de EducSex Villa Victoria">
+          </div>
+          <p class="mb-1 fw-bold">EducSex Villa Victoria · Proyecto de CECyTO</p>
+          <p class="mb-1">Información educativa. No sustituye la atención médica ni la orientación profesional.</p>
+          <p class="mb-0">Revisión de contenidos: <time datetime="2026-10-26">26 de octubre de 2026</time>.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-1">Emergencias: <a href="tel:911">911</a> · Línea de la Vida: <a href="tel:8009112000">800 911 2000</a></p>
+          <a href="#inicio" class="enlace-pie"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Volver al inicio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL: DETALLE DEL DIRECTORIO ===================== -->
+  <div class="modal fade" id="modalDirectorio" tabindex="-1" aria-labelledby="modalDirectorioTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content modal-neon">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="modalDirectorioTitulo">Detalle</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar detalle"></button>
+        </div>
+        <div class="modal-body" id="modalDirectorioCuerpo"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CHAT EduSex AI ===================== -->
+  <button type="button" class="boton-chat" id="btnChatFlotante" aria-controls="ventanaChat" aria-expanded="false" aria-label="Abrir asistente EduSex AI">
+    <i class="fa-solid fa-comment-medical" aria-hidden="true"></i>
+  </button>
+
+  <div class="ventana-chat" id="ventanaChat" role="dialog" aria-modal="false" aria-labelledby="chatTitulo" hidden>
+    <div class="chat-encabezado">
+      <div>
+        <p class="mb-0 fw-bold" id="chatTitulo"><i class="fa-solid fa-robot" aria-hidden="true"></i> EduSex AI</p>
+        <p class="mb-0 small">Tu asistente de información y orientación</p>
+      </div>
+      <div class="d-flex gap-1">
+        <button type="button" class="btn btn-sm btn-outline-light" id="btnBorrarChat" aria-label="Borrar conversación"><i class="fa-solid fa-trash-can" aria-hidden="true"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-light" id="btnCerrarChat" aria-label="Cerrar asistente"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+    </div>
+    <p class="chat-aviso">
+      EduSex ofrece información educativa. No sustituye la atención médica ni la orientación profesional.
+      <a href="#recursos" id="btnRecursosChat" class="btn btn-sm btn-neon-verde mt-1">Consultar recursos oficiales</a>
+    </p>
+    <div class="chat-mensajes" id="chatMensajes" role="log" aria-live="polite" aria-label="Conversación"></div>
+    <div class="chat-rapidas" id="chatRapidas" role="group" aria-label="Preguntas rápidas"></div>
+    <form class="chat-formulario" id="formChat" autocomplete="off">
+      <label for="campoChat" class="visually-hidden">Escribe tu pregunta</label>
+      <input type="text" id="campoChat" class="form-control" placeholder="Escribe tu pregunta…" maxlength="300">
+      <button type="submit" class="btn btn-neon-azul" aria-label="Enviar mensaje"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+    </form>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/calculos.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/mapa.js"></script>
+  <script src="js/estadistica.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
